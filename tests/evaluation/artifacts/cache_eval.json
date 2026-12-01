@@ -1,0 +1,1051 @@
+{
+  "generated_at": "2026-11-27T21:06:51+0800",
+  "note": "cache_ratio = cached_input_tokens / input_tokens（provider usage）；首次调用可能已命中跨请求 system/memory 前缀缓存。",
+  "scenarios": {
+    "same_conversation_simple": {
+      "question": "请只回答一个词：猫甲亢的首选药物类别是什么？",
+      "conversation_id": "83511a93-0b62-42f9-ac3d-826fa7aa1c70",
+      "runs": [
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7960,
+          "cached_tokens": 3840,
+          "cache_ratio": 0.4824,
+          "first_call_ratio": 0.6932,
+          "later_call_ratio_mean": 0.381,
+          "call_ratios": [
+            0.6932,
+            0.381
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 1,
+          "input_tokens": 2812,
+          "cached_tokens": 1792,
+          "cache_ratio": 0.6373,
+          "first_call_ratio": 0.6373,
+          "later_call_ratio_mean": null,
+          "call_ratios": [
+            0.6373
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 1,
+          "input_tokens": 2835,
+          "cached_tokens": 1920,
+          "cache_ratio": 0.6772,
+          "first_call_ratio": 0.6772,
+          "later_call_ratio_mean": null,
+          "call_ratios": [
+            0.6772
+          ]
+        }
+      ],
+      "raw": [
+        {
+          "conversation_id": "83511a93-0b62-42f9-ac3d-826fa7aa1c70",
+          "run_id": "1db3f14c-45c9-58b2-940d-549925f44f83",
+          "status": "completed",
+          "duration_ms": 7884.3,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2585,
+              "cached_tokens": 1792,
+              "cache_ratio": 0.6932,
+              "output_tokens": 105,
+              "latency_ms": 729,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5375,
+              "cached_tokens": 2048,
+              "cache_ratio": 0.381,
+              "output_tokens": 4,
+              "latency_ms": 359,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10348,
+            "output_tokens": 256,
+            "total_tokens": 10604,
+            "cached_input_tokens": 6016,
+            "reasoning_tokens": 51,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "83511a93-0b62-42f9-ac3d-826fa7aa1c70",
+          "run_id": "680d25ef-533c-55c0-b98e-eb84cf6b543a",
+          "status": "completed",
+          "duration_ms": 1909.7,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2812,
+              "cached_tokens": 1792,
+              "cache_ratio": 0.6373,
+              "output_tokens": 31,
+              "latency_ms": 696,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 5472,
+            "output_tokens": 142,
+            "total_tokens": 5614,
+            "cached_input_tokens": 4096,
+            "reasoning_tokens": 27,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "83511a93-0b62-42f9-ac3d-826fa7aa1c70",
+          "run_id": "6c03d590-2b3b-58de-a22c-19788a47ae22",
+          "status": "completed",
+          "duration_ms": 1652.1,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2835,
+              "cached_tokens": 1920,
+              "cache_ratio": 0.6772,
+              "output_tokens": 38,
+              "latency_ms": 589,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 5521,
+            "output_tokens": 149,
+            "total_tokens": 5670,
+            "cached_input_tokens": 4352,
+            "reasoning_tokens": 34,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "same_conversation_rag": {
+      "question": "猫甲亢使用甲巯咪唑的起始剂量和最大日剂量是多少？",
+      "conversation_id": "597c635f-38ae-4a9b-ae0b-3f377b588def",
+      "runs": [
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7852,
+          "cached_tokens": 3840,
+          "cache_ratio": 0.489,
+          "first_call_ratio": 0.6975,
+          "later_call_ratio_mean": 0.3877,
+          "call_ratios": [
+            0.6975,
+            0.3877
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 9123,
+          "cached_tokens": 5248,
+          "cache_ratio": 0.5752,
+          "first_call_ratio": 0.5536,
+          "later_call_ratio_mean": 0.5872,
+          "call_ratios": [
+            0.5536,
+            0.5872
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 10623,
+          "cached_tokens": 6656,
+          "cache_ratio": 0.6266,
+          "first_call_ratio": 0.6312,
+          "later_call_ratio_mean": 0.6239,
+          "call_ratios": [
+            0.6312,
+            0.6239
+          ]
+        }
+      ],
+      "raw": [
+        {
+          "conversation_id": "597c635f-38ae-4a9b-ae0b-3f377b588def",
+          "run_id": "1ee372d6-1453-506c-a622-36334a03faba",
+          "status": "completed",
+          "duration_ms": 7343.9,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2569,
+              "cached_tokens": 1792,
+              "cache_ratio": 0.6975,
+              "output_tokens": 77,
+              "latency_ms": 780,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5283,
+              "cached_tokens": 2048,
+              "cache_ratio": 0.3877,
+              "output_tokens": 585,
+              "latency_ms": 3935,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10245,
+            "output_tokens": 814,
+            "total_tokens": 11059,
+            "cached_input_tokens": 6016,
+            "reasoning_tokens": 184,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "597c635f-38ae-4a9b-ae0b-3f377b588def",
+          "run_id": "d4bcd5d0-c369-5fc4-9e26-1d16146794d4",
+          "status": "completed",
+          "duration_ms": 4890.0,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 3237,
+              "cached_tokens": 1792,
+              "cache_ratio": 0.5536,
+              "output_tokens": 221,
+              "latency_ms": 1327,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5886,
+              "cached_tokens": 3456,
+              "cache_ratio": 0.5872,
+              "output_tokens": 420,
+              "latency_ms": 2204,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 12035,
+            "output_tokens": 804,
+            "total_tokens": 12839,
+            "cached_input_tokens": 7552,
+            "reasoning_tokens": 168,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "597c635f-38ae-4a9b-ae0b-3f377b588def",
+          "run_id": "c9a4b325-1850-5fd2-8d4b-201346ab7246",
+          "status": "completed",
+          "duration_ms": 6652.2,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 3853,
+              "cached_tokens": 2432,
+              "cache_ratio": 0.6312,
+              "output_tokens": 489,
+              "latency_ms": 2993,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 6770,
+              "cached_tokens": 4224,
+              "cache_ratio": 0.6239,
+              "output_tokens": 438,
+              "latency_ms": 2256,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 14013,
+            "output_tokens": 1095,
+            "total_tokens": 15108,
+            "cached_input_tokens": 8960,
+            "reasoning_tokens": 437,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "fresh_conversation_simple": {
+      "question": "请只回答一个词：猫甲亢的首选药物类别是什么？",
+      "runs": [
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 8002,
+          "cached_tokens": 5120,
+          "cache_ratio": 0.6398,
+          "first_call_ratio": 0.9408,
+          "later_call_ratio_mean": 0.4962,
+          "call_ratios": [
+            0.9408,
+            0.4962
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7962,
+          "cached_tokens": 4864,
+          "cache_ratio": 0.6109,
+          "first_call_ratio": 0.8975,
+          "later_call_ratio_mean": 0.4745,
+          "call_ratios": [
+            0.8975,
+            0.4745
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7929,
+          "cached_tokens": 5120,
+          "cache_ratio": 0.6457,
+          "first_call_ratio": 0.9474,
+          "later_call_ratio_mean": 0.5013,
+          "call_ratios": [
+            0.9474,
+            0.5013
+          ]
+        }
+      ],
+      "raw": [
+        {
+          "conversation_id": "5d8c8a5f-ffcc-41c5-825c-a73aa9237cde",
+          "run_id": "07e26c45-7bcc-50f4-bc23-e78e5323ac0d",
+          "status": "completed",
+          "duration_ms": 4109.1,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2585,
+              "cached_tokens": 2432,
+              "cache_ratio": 0.9408,
+              "output_tokens": 147,
+              "latency_ms": 1247,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5417,
+              "cached_tokens": 2688,
+              "cache_ratio": 0.4962,
+              "output_tokens": 19,
+              "latency_ms": 713,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10390,
+            "output_tokens": 313,
+            "total_tokens": 10703,
+            "cached_input_tokens": 7296,
+            "reasoning_tokens": 106,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "cc4c694c-1f0a-48b0-8ffc-49ed7258a610",
+          "run_id": "c51a41ce-ff48-5dba-81eb-585a1abcce5f",
+          "status": "completed",
+          "duration_ms": 4635.9,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2567,
+              "cached_tokens": 2304,
+              "cache_ratio": 0.8975,
+              "output_tokens": 143,
+              "latency_ms": 972,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5395,
+              "cached_tokens": 2560,
+              "cache_ratio": 0.4745,
+              "output_tokens": 4,
+              "latency_ms": 1296,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10350,
+            "output_tokens": 293,
+            "total_tokens": 10643,
+            "cached_input_tokens": 7040,
+            "reasoning_tokens": 87,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "31a6ee94-f03c-4923-a1be-415b6768d0f9",
+          "run_id": "a69faaea-e56e-51b1-8f5f-7142475b3a98",
+          "status": "completed",
+          "duration_ms": 4147.0,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2567,
+              "cached_tokens": 2432,
+              "cache_ratio": 0.9474,
+              "output_tokens": 110,
+              "latency_ms": 888,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5362,
+              "cached_tokens": 2688,
+              "cache_ratio": 0.5013,
+              "output_tokens": 4,
+              "latency_ms": 1477,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10317,
+            "output_tokens": 260,
+            "total_tokens": 10577,
+            "cached_input_tokens": 7296,
+            "reasoning_tokens": 54,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "model_first_call": {
+      "question": "请只回答一个词：猫甲亢的首选药物类别是什么？",
+      "models": [
+        "chat-main",
+        "chat-no-thinking"
+      ],
+      "runs": [
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 8005,
+          "cached_tokens": 5120,
+          "cache_ratio": 0.6396,
+          "first_call_ratio": 0.9408,
+          "later_call_ratio_mean": 0.4959,
+          "call_ratios": [
+            0.9408,
+            0.4959
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7965,
+          "cached_tokens": 1408,
+          "cache_ratio": 0.1768,
+          "first_call_ratio": 0.0,
+          "later_call_ratio_mean": 0.2605,
+          "call_ratios": [
+            0.0,
+            0.2605
+          ]
+        }
+      ],
+      "raw": [
+        {
+          "conversation_id": "fae97e4b-8968-4863-a5de-09598b92f4e9",
+          "run_id": "8a61932c-0530-5f9a-a3da-c16559ef09a7",
+          "status": "completed",
+          "duration_ms": 3740.0,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2585,
+              "cached_tokens": 2432,
+              "cache_ratio": 0.9408,
+              "output_tokens": 150,
+              "latency_ms": 1129,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5420,
+              "cached_tokens": 2688,
+              "cache_ratio": 0.4959,
+              "output_tokens": 4,
+              "latency_ms": 598,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10393,
+            "output_tokens": 301,
+            "total_tokens": 10694,
+            "cached_input_tokens": 7296,
+            "reasoning_tokens": 93,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "fdca1ea1-0a5a-4b8f-abc0-8ab7adbc12fe",
+          "run_id": "d872f79e-94ff-515f-b18b-595c69c80dcb",
+          "status": "completed",
+          "duration_ms": 2945.9,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2560,
+              "cached_tokens": 0,
+              "cache_ratio": 0.0,
+              "output_tokens": 54,
+              "latency_ms": 574,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5405,
+              "cached_tokens": 1408,
+              "cache_ratio": 0.2605,
+              "output_tokens": 3,
+              "latency_ms": 914,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10353,
+            "output_tokens": 204,
+            "total_tokens": 10557,
+            "cached_input_tokens": 3584,
+            "reasoning_tokens": 0,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "user_profile_first_call": {
+      "question": "请只回答一个词：猫甲亢的首选药物类别是什么？",
+      "users": [
+        "xiaobai",
+        "xiaoxin"
+      ],
+      "runs": [
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 7997,
+          "cached_tokens": 5120,
+          "cache_ratio": 0.6402,
+          "first_call_ratio": 0.9408,
+          "later_call_ratio_mean": 0.4967,
+          "call_ratios": [
+            0.9408,
+            0.4967
+          ]
+        },
+        {
+          "status": "completed",
+          "calls": 2,
+          "input_tokens": 8146,
+          "cached_tokens": 3840,
+          "cache_ratio": 0.4714,
+          "first_call_ratio": 0.6692,
+          "later_call_ratio_mean": 0.3745,
+          "call_ratios": [
+            0.6692,
+            0.3745
+          ]
+        }
+      ],
+      "raw": [
+        {
+          "conversation_id": "c521e5b8-5c4a-426b-a56a-ad323e7f0386",
+          "run_id": "bfb67259-ca5f-5792-ab9a-2446fb364bdb",
+          "status": "completed",
+          "duration_ms": 4969.3,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2585,
+              "cached_tokens": 2432,
+              "cache_ratio": 0.9408,
+              "output_tokens": 142,
+              "latency_ms": 1402,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5412,
+              "cached_tokens": 2688,
+              "cache_ratio": 0.4967,
+              "output_tokens": 4,
+              "latency_ms": 1314,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10385,
+            "output_tokens": 293,
+            "total_tokens": 10678,
+            "cached_input_tokens": 7296,
+            "reasoning_tokens": 86,
+            "source": "provider"
+          }
+        },
+        {
+          "conversation_id": "d7c0aaed-2bfb-42d2-b304-f3670dae6074",
+          "run_id": "fc7dd31c-e8bc-5655-ae96-6ea85e6ceec2",
+          "status": "completed",
+          "duration_ms": 3869.8,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2678,
+              "cached_tokens": 1792,
+              "cache_ratio": 0.6692,
+              "output_tokens": 105,
+              "latency_ms": 1050,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5468,
+              "cached_tokens": 2048,
+              "cache_ratio": 0.3745,
+              "output_tokens": 4,
+              "latency_ms": 624,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10531,
+            "output_tokens": 256,
+            "total_tokens": 10787,
+            "cached_input_tokens": 6016,
+            "reasoning_tokens": 49,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "multi_step_rag": {
+      "question": "猫甲亢使用甲巯咪唑的起始剂量和最大日剂量是多少？",
+      "run": {
+        "status": "completed",
+        "calls": 2,
+        "input_tokens": 7934,
+        "cached_tokens": 4864,
+        "cache_ratio": 0.6131,
+        "first_call_ratio": 0.8865,
+        "later_call_ratio_mean": 0.4799,
+        "call_ratios": [
+          0.8865,
+          0.4799
+        ]
+      },
+      "raw": [
+        {
+          "conversation_id": "adc5dc00-3257-4cb9-8823-ac508e86971c",
+          "run_id": "a71b90c6-924b-585c-825f-746ef8894508",
+          "status": "completed",
+          "duration_ms": 7814.7,
+          "calls": [
+            {
+              "call": 1,
+              "step_no": 1,
+              "purpose": null,
+              "input_tokens": 2599,
+              "cached_tokens": 2304,
+              "cache_ratio": 0.8865,
+              "output_tokens": 99,
+              "latency_ms": 1198,
+              "finish_reason": "tool_calls"
+            },
+            {
+              "call": 2,
+              "step_no": 2,
+              "purpose": null,
+              "input_tokens": 5335,
+              "cached_tokens": 2560,
+              "cache_ratio": 0.4799,
+              "output_tokens": 571,
+              "latency_ms": 4137,
+              "finish_reason": "stop"
+            }
+          ],
+          "run_usage": {
+            "input_tokens": 10327,
+            "output_tokens": 833,
+            "total_tokens": 11160,
+            "cached_input_tokens": 7040,
+            "reasoning_tokens": 143,
+            "source": "provider"
+          }
+        }
+      ]
+    },
+    "long_conversation": {
+      "conversation_id": "38d8d2fd-55b0-4afe-99d9-f0bda3b86299",
+      "per_turn": [
+        {
+          "round": 1,
+          "input_tokens": 4668,
+          "cached_tokens": 3584,
+          "cache_ratio": 0.7678,
+          "ttft_ms": 2416.1,
+          "duration_ms": 4087.6
+        },
+        {
+          "round": 2,
+          "input_tokens": 20466,
+          "cached_tokens": 12672,
+          "cache_ratio": 0.6192,
+          "ttft_ms": 1867.0,
+          "duration_ms": 21317.5
+        },
+        {
+          "round": 3,
+          "input_tokens": 41467,
+          "cached_tokens": 27392,
+          "cache_ratio": 0.6606,
+          "ttft_ms": 3033.2,
+          "duration_ms": 34013.4
+        },
+        {
+          "round": 4,
+          "input_tokens": 22500,
+          "cached_tokens": 10496,
+          "cache_ratio": 0.4665,
+          "ttft_ms": 2442.2,
+          "duration_ms": 19345.2
+        },
+        {
+          "round": 5,
+          "input_tokens": 41146,
+          "cached_tokens": 29056,
+          "cache_ratio": 0.7062,
+          "ttft_ms": 1587.8,
+          "duration_ms": 21187.4
+        },
+        {
+          "round": 6,
+          "input_tokens": 48916,
+          "cached_tokens": 35968,
+          "cache_ratio": 0.7353,
+          "ttft_ms": 1971.7,
+          "duration_ms": 27784.8
+        },
+        {
+          "round": 7,
+          "input_tokens": 37391,
+          "cached_tokens": 27776,
+          "cache_ratio": 0.7429,
+          "ttft_ms": 2528.4,
+          "duration_ms": 14938.1
+        },
+        {
+          "round": 8,
+          "input_tokens": 39209,
+          "cached_tokens": 26752,
+          "cache_ratio": 0.6823,
+          "ttft_ms": 1426.4,
+          "duration_ms": 13156.5
+        },
+        {
+          "round": 9,
+          "input_tokens": 67141,
+          "cached_tokens": 54912,
+          "cache_ratio": 0.8179,
+          "ttft_ms": 1416.0,
+          "duration_ms": 26627.5
+        },
+        {
+          "round": 10,
+          "input_tokens": 111319,
+          "cached_tokens": 92800,
+          "cache_ratio": 0.8336,
+          "ttft_ms": 1834.3,
+          "duration_ms": 28317.7
+        },
+        {
+          "round": 11,
+          "input_tokens": 88995,
+          "cached_tokens": 72832,
+          "cache_ratio": 0.8184,
+          "ttft_ms": 2553.1,
+          "duration_ms": 27743.6
+        },
+        {
+          "round": 12,
+          "input_tokens": 96789,
+          "cached_tokens": 83456,
+          "cache_ratio": 0.8622,
+          "ttft_ms": 1710.1,
+          "duration_ms": 19590.1
+        },
+        {
+          "round": 13,
+          "input_tokens": 103571,
+          "cached_tokens": 91392,
+          "cache_ratio": 0.8824,
+          "ttft_ms": 2327.6,
+          "duration_ms": 29283.3
+        },
+        {
+          "round": 14,
+          "input_tokens": 118599,
+          "cached_tokens": 101376,
+          "cache_ratio": 0.8548,
+          "ttft_ms": 1650.5,
+          "duration_ms": 26040.9
+        },
+        {
+          "round": 15,
+          "input_tokens": 78134,
+          "cached_tokens": 31488,
+          "cache_ratio": 0.403,
+          "ttft_ms": 2553.6,
+          "duration_ms": 25609.0
+        },
+        {
+          "round": 16,
+          "input_tokens": 57230,
+          "cached_tokens": 40448,
+          "cache_ratio": 0.7068,
+          "ttft_ms": 1487.1,
+          "duration_ms": 20542.6
+        },
+        {
+          "round": 17,
+          "input_tokens": 101079,
+          "cached_tokens": 80512,
+          "cache_ratio": 0.7965,
+          "ttft_ms": 1772.8,
+          "duration_ms": 29079.0
+        },
+        {
+          "round": 18,
+          "input_tokens": 36821,
+          "cached_tokens": 28800,
+          "cache_ratio": 0.7822,
+          "ttft_ms": 2580.2,
+          "duration_ms": 19276.4
+        },
+        {
+          "round": 19,
+          "input_tokens": 39764,
+          "cached_tokens": 4480,
+          "cache_ratio": 0.1127,
+          "ttft_ms": 1512.0,
+          "duration_ms": 14519.7
+        },
+        {
+          "round": 20,
+          "input_tokens": 41720,
+          "cached_tokens": 35584,
+          "cache_ratio": 0.8529,
+          "ttft_ms": 1377.8,
+          "duration_ms": 13317.9
+        }
+      ],
+      "summary": {
+        "rounds": 20,
+        "completed": 20,
+        "ttft_ms": {
+          "count": 20,
+          "mean": 2002.4,
+          "p50": 1867.0,
+          "p90": 2553.6,
+          "p95": 2580.2,
+          "max": 3033.2
+        },
+        "duration_ms": {
+          "count": 20,
+          "mean": 21788.9,
+          "p50": 21317.5,
+          "p90": 29079.0,
+          "p95": 29283.3,
+          "max": 34013.4
+        },
+        "input_tokens_total": 1196925,
+        "output_tokens_total": 73401,
+        "cached_tokens_total": 891776,
+        "cache_ratio": 0.7451,
+        "cache_ratio_mean_per_turn": 0.7052,
+        "search_kb_calls_total": 52,
+        "get_tool_result_calls_total": 2,
+        "resolve_chunk_conflict_calls_total": 1,
+        "compression": {
+          "compression_count": 1,
+          "covered_through_seq": 60,
+          "topics": [
+            [
+              "宠物基本信息",
+              "豆豆：8 岁布偶猫，确诊肥厚型心肌病（HCM），目前无胸腔积液；旺财：3 岁柯基，最近三天反复呕吐。"
+            ],
+            [
+              "豆豆 HCM 日常监测",
+              "HCM 猫居家监测重点为静息/睡眠呼吸率（看趋势）、呼吸方式、体重、食欲饮水尿量、精神活动耐量、后肢循环状态与黏膜颜色；医院定期复查超声心动、血压、胸片、心电图/fBNP、血液检查（肾功、电解质、UPC、CBC、TT4）。静息呼吸持续>30 次/分需当天联系兽医，>40 次/分或张口呼吸、发绀按急诊处理（通用临床经验，非知识库结论）。"
+            ],
+            [
+              "旺财呕吐排查",
+              "犬反复呕吐排查分四层：消化道本身、胰胆与腹腔器官、全身代谢与内分泌、感染寄生虫与中毒。第一梯队含病史、体检、CBC、生化、电解质血气、尿检尿比重、cPL、腹部 X 线两体位、腹部超声、粪便检查、传染病筛查（细小、犬瘟抗原或 PCR）。"
+            ],
+            [
+              "马罗匹坦用药",
+              "马罗匹坦为 NK-1 受体拮抗剂止吐药。犬片剂最低 2 mg/kg PO 每日 1 次（≥7 月龄至呕吐缓解，2–7 月龄至多 5 日）；犬注射液 1.0 mg/kg SC q24h。猫仅注射液为正式注册适应证，剂量同为 1.0 mg/kg SC q24h，适用年龄≥16 周龄（犬≥8 周龄），片剂用于猫属超说明书。心脏疾病犬猫慎用，禁与钙通道拮抗剂合用；肝功能障碍慎用；须先排除肠梗阻。"
+            ],
+            [
+              "犬细小与猫瘟支持治疗",
+              "CPV 与 FPV 同属细小病毒属，均无杀病毒特效药，以支持治疗为核心：补液与电解质酸碱纠正、止吐、尽早营养支持、益生菌；抗菌药不作非特异一线，仅用于严重中性粒细胞减少、SIRS/败血症等重症。差异：猫瘟突出全血细胞减少与免疫抑制，抗菌药触发门槛更低、禁食耐受更差；犬细小突出出血性肠炎与心肌炎型。二者预防均靠核心疫苗，末剂坚持到 16 周龄以上。"
+            ],
+            [
+              "恩诺沙星用药",
+              "恩诺沙星在猫可致视网膜变性甚至失明（与 ABCG2 多态性有关），知识库建议尽量避免用于猫；犬剂量 5–20 mg/kg PO 每日 1 次（手册可 PO/IV/SC）。共同禁忌：幼龄动物软骨损伤、氟喹诺酮过敏；CNS 疾病慎用；长疗程须先做培养药敏。"
+            ],
+            [
+              "猫慢性肾病分期管理",
+              "猫 CKD 管理三步：肌酐/SDMA 定 IRIS 1–4 期，UPC 与血压定亚分期，逐项处理并发症。猫 UPC>0.4 为蛋白尿、0.2–0.4 临界；蛋白尿用 RAAS 阻断（贝那普利 0.25–0.5 mg/kg PO q12h 或 0.5 mg/kg q24h；替米沙坦 1.5 mg/kg q12h×14 日后 2 mg/kg q24h），并定期监测肌酐、血钾、血压。血磷先饮食限磷，2–"
+            ]
+          ],
+          "facts": [
+            "豆豆是 8 岁布偶猫，确诊肥厚型心肌病（HCM），目前没有胸腔积液。",
+            "旺财是 3 岁柯基，最近三天反复呕吐。",
+            "马罗匹坦对患有心脏病的犬猫需慎用，且不能与钙离子通道拮抗剂合用；豆豆确诊 HCM，若在用地尔硫䓬等钙拮抗剂则属禁忌。",
+            "恩诺沙星在猫可致视网膜变性甚至失明，知识库建议尽量避免用于猫；犬剂量为 5–20 mg/kg PO 每日 1 次。",
+            "猫 CKD 蛋白尿判定：UPC>0.4 为蛋白尿，0.2–0.4 为临界蛋白尿。",
+            "猫 CKD 血磷处理阶梯：先饮食限磷，2–3 个月仍不达标再加磷结合剂，且磷结合剂必须随餐服用。"
+          ]
+        },
+        "messages": {
+          "c": 125,
+          "m": 125
+        },
+        "input_tokens_series": [
+          4668,
+          20466,
+          41467,
+          22500,
+          41146,
+          48916,
+          37391,
+          39209,
+          67141,
+          111319,
+          88995,
+          96789,
+          103571,
+          118599,
+          78134,
+          57230,
+          101079,
+          36821,
+          39764,
+          41720
+        ],
+        "duration_series": [
+          4087.6,
+          21317.5,
+          34013.4,
+          19345.2,
+          21187.4,
+          27784.8,
+          14938.1,
+          13156.5,
+          26627.5,
+          28317.7,
+          27743.6,
+          19590.1,
+          29283.3,
+          26040.9,
+          25609.0,
+          20542.6,
+          29079.0,
+          19276.4,
+          14519.7,
+          13317.9
+        ],
+        "ttft_series": [
+          2416.1,
+          1867.0,
+          3033.2,
+          2442.2,
+          1587.8,
+          1971.7,
+          2528.4,
+          1426.4,
+          1416.0,
+          1834.3,
+          2553.1,
+          1710.1,
+          2327.6,
+          1650.5,
+          2553.6,
+          1487.1,
+          1772.8,
+          2580.2,
+          1512.0,
+          1377.8
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "health": {
+    "total": 500,
+    "concurrency": 50,
+    "wall_s": 0.387,
+    "rps": 1292.65,
+    "p50": 33.0,
+    "p95": 48.9,
+    "p99": 55.5,
+    "max": 69.6,
+    "errors": 0
+  },
+  "conversations": {
+    "total": 500,
+    "concurrency": 50,
+    "wall_s": 1.186,
+    "rps": 421.54,
+    "p50": 102.0,
+    "p95": 266.1,
+    "p99": 280.5,
+    "max": 286.4,
+    "errors": 0
+  }
+}

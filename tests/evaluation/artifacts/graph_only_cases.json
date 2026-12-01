@@ -1,0 +1,1103 @@
+[
+  {
+    "query": "犬细小病毒病怎么预防？",
+    "next_hops": [
+      "CPV 疫苗",
+      "MLV 疫苗",
+      "PCR方法",
+      "PCR检测方法",
+      "cpv-2c",
+      "抗CPV抗体",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "母源抗体",
+      "犬四联疫苗",
+      "犬用核心MLV 疫苗",
+      "犬类核心 MLV 疫苗",
+      "犬细小病毒疫苗",
+      "细小病毒性肠炎",
+      "荧光抗体检查",
+      "血清学检测",
+      "血清学监测",
+      "重组活疫苗"
+    ],
+    "graph_stage_out": 35,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "猫狗疫苗接种指南.pdf",
+        "疫苗接种后不良事件的问题",
+        0.8287064275446117
+      ],
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "母源抗体对免疫接种的影响",
+        0.7983396603604065
+      ],
+      [
+        3,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        0.7907896211245145
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        0.786323967884623
+      ],
+      [
+        5,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        0.752807261808861
+      ],
+      [
+        6,
+        "猫狗疫苗接种指南.pdf",
+        "疫苗接种后不良事件的问题",
+        null
+      ],
+      [
+        7,
+        "猫狗疫苗接种指南.pdf",
+        "我听说猫“过度接种疫苗”有时会导致慢性肾病（CKD）。这是真的吗？",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "犬细小病毒病和什么疫苗有关？",
+    "next_hops": [
+      "CPV 疫苗",
+      "MLV 疫苗",
+      "PCR方法",
+      "PCR检测方法",
+      "cpv-2c",
+      "抗CPV抗体",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "母源抗体",
+      "犬四联疫苗",
+      "犬用核心MLV 疫苗",
+      "犬类核心 MLV 疫苗",
+      "犬细小病毒疫苗",
+      "细小病毒性肠炎",
+      "荧光抗体检查",
+      "血清学检测",
+      "血清学监测",
+      "重组活疫苗"
+    ],
+    "graph_stage_out": 35,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        0.8443549316045624
+      ],
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "疫苗接种后不良事件的问题",
+        0.8199438074190643
+      ],
+      [
+        3,
+        "猫狗疫苗接种指南.pdf",
+        "收容所犬猫的核心疫苗",
+        0.8166330096886516
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "不同类型的疫苗",
+        0.7917398517315202
+      ],
+      [
+        5,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        0.7893834823137655
+      ],
+      [
+        6,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        null
+      ],
+      [
+        7,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "猫瘟怎么预防？",
+    "next_hops": [
+      "FVRCP疫苗",
+      "三价猫核心疫苗",
+      "流涎"
+    ],
+    "graph_stage_out": 4,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "册-06_疫苗与免疫程序.md",
+        "6.1 猫：核心疫苗与非核心疫苗",
+        0.8306993382948606
+      ],
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "宠物猫核心疫苗",
+        0.817742325784126
+      ],
+      [
+        3,
+        "册-06_疫苗与免疫程序.md",
+        "6.2 猫：幼猫首免原则",
+        0.8173054624300777
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "宠物猫核心疫苗",
+        0.7392396694638017
+      ],
+      [
+        5,
+        "猫狗疫苗接种指南.pdf",
+        "有关疫苗及其使用问题",
+        0.7055475908435633
+      ],
+      [
+        6,
+        "猫狗疫苗接种指南.pdf",
+        "宠物猫核心疫苗",
+        null
+      ],
+      [
+        7,
+        "册-06_疫苗与免疫程序.md",
+        "6.3 猫：疫苗类型与保护特点",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "恩诺沙星会让猫看不见吗？",
+    "next_hops": [
+      "下尿路感染",
+      "感染性心包炎",
+      "抗生素",
+      "抗菌药",
+      "支气管肺炎",
+      "犬肉芽肿性结肠炎",
+      "肝胆疾病",
+      "肺实变",
+      "胃肠感染",
+      "脓皮病"
+    ],
+    "graph_stage_out": 12,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "药-01_抗菌药物.md",
+        "1.1 恩诺沙星片（Enrofloxacin）",
+        0.9728896574780681
+      ],
+      [
+        2,
+        "药-01_抗菌药物.md",
+        "喹诺酮类给药剂量",
+        0.9202462574136063
+      ],
+      [
+        3,
+        "药-01_抗菌药物.md",
+        "1.2 马波沙星咀嚼片（Marbofloxacin）",
+        0.6339059040543298
+      ],
+      [
+        4,
+        "册-03_泌尿肾脏内分泌与神经疾病.md",
+        "3.1 细菌性膀胱炎 / 下尿路感染",
+        0.6253758965570219
+      ],
+      [
+        5,
+        "册-01_消化系统疾病.md",
+        "1.3 结肠炎（大肠性腹泻）",
+        0.5844729720692444
+      ],
+      [
+        6,
+        "药-01_抗菌药物.md",
+        "四环素消除、分布与清除",
+        null
+      ],
+      [
+        7,
+        "册-03_泌尿肾脏内分泌与神经疾病.md",
+        "3.2 犬传染性气管支气管炎（犬窝咳）",
+        null
+      ],
+      [
+        8,
+        "册-01_消化系统疾病.md",
+        "1.2 慢性腹泻 / 慢性肠病",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "恩诺沙星会伤害猫的眼睛吗？",
+    "next_hops": [
+      "下尿路感染",
+      "感染性心包炎",
+      "抗生素",
+      "抗菌药",
+      "支气管肺炎",
+      "犬肉芽肿性结肠炎",
+      "肝胆疾病",
+      "肺实变",
+      "胃肠感染",
+      "脓皮病"
+    ],
+    "graph_stage_out": 12,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "药-01_抗菌药物.md",
+        "1.1 恩诺沙星片（Enrofloxacin）",
+        0.986679056410314
+      ],
+      [
+        2,
+        "药-03_抗寄生虫药.md",
+        "3.2 氟雷拉纳滴剂（Fluralaner，猫）",
+        0.675209727848312
+      ],
+      [
+        3,
+        "册-03_泌尿肾脏内分泌与神经疾病.md",
+        "3.1 细菌性膀胱炎 / 下尿路感染",
+        0.611701471073055
+      ],
+      [
+        4,
+        "册-03_泌尿肾脏内分泌与神经疾病.md",
+        "3.3 猫上呼吸道感染综合征",
+        0.5796058361571633
+      ],
+      [
+        5,
+        "册-01_消化系统疾病.md",
+        "1.3 结肠炎（大肠性腹泻）",
+        0.5251366996238863
+      ],
+      [
+        6,
+        "药-01_抗菌药物.md",
+        "1.2 马波沙星咀嚼片（Marbofloxacin）",
+        null
+      ],
+      [
+        7,
+        "册-03_泌尿肾脏内分泌与神经疾病.md",
+        "3.2 犬传染性气管支气管炎（犬窝咳）",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "马罗匹坦对坐车呕吐有用吗？",
+    "next_hops": [
+      "呕吐",
+      "慢性肾病",
+      "晕动病",
+      "注射液"
+    ],
+    "graph_stage_out": 6,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "药-05_胃肠与止吐药.md",
+        "5.1 枸橼酸马罗匹坦（Maropitant Citrate）",
+        0.861971604733992
+      ],
+      [
+        2,
+        "药-05_胃肠与止吐药.md",
+        "5.1.L 标签说明书要点（原文提炼，英文术语与剂量保留）",
+        0.8560203564005987
+      ],
+      [
+        3,
+        "药-05_胃肠与止吐药.md",
+        "5.1.2 片剂（犬）",
+        0.7920772265615175
+      ],
+      [
+        4,
+        "册-01_消化系统疾病.md",
+        "1.1 呕吐 / 急性胃炎",
+        0.7187984597430799
+      ],
+      [
+        5,
+        "药-05_胃肠与止吐药.md",
+        "5.1.1 注射液",
+        0.6621232028357964
+      ],
+      [
+        6,
+        "药-05_胃肠与止吐药.md",
+        "5.2 米氮平透皮膏（Mirtazapine，商品名 Mirataz，猫）",
+        null
+      ],
+      [
+        7,
+        "册-01_消化系统疾病.md",
+        "1.2 慢性腹泻 / 慢性肠病",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_TRUNCATED"
+    ]
+  },
+  {
+    "query": "马罗匹坦能防晕车吗？",
+    "next_hops": [
+      "呕吐",
+      "慢性肾病",
+      "晕动病",
+      "注射液"
+    ],
+    "graph_stage_out": 6,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "药-05_胃肠与止吐药.md",
+        "5.1 枸橼酸马罗匹坦（Maropitant Citrate）",
+        0.8964055497387087
+      ],
+      [
+        2,
+        "药-05_胃肠与止吐药.md",
+        "5.1.L 标签说明书要点（原文提炼，英文术语与剂量保留）",
+        0.8347502286342037
+      ],
+      [
+        3,
+        "药-05_胃肠与止吐药.md",
+        "5.1.2 片剂（犬）",
+        0.8186187228530369
+      ],
+      [
+        4,
+        "册-01_消化系统疾病.md",
+        "1.1 呕吐 / 急性胃炎",
+        0.7330254239260906
+      ],
+      [
+        5,
+        "药-05_胃肠与止吐药.md",
+        "5.1.1 注射液",
+        0.7007441238976745
+      ],
+      [
+        6,
+        "药-05_胃肠与止吐药.md",
+        "5.2 米氮平透皮膏（Mirtazapine，商品名 Mirataz，猫）",
+        null
+      ],
+      [
+        7,
+        "册-01_消化系统疾病.md",
+        "1.2 慢性腹泻 / 慢性肠病",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_TRUNCATED"
+    ]
+  },
+  {
+    "query": "马罗匹坦注射液和片剂有什么不同？",
+    "next_hops": [
+      "呕吐",
+      "慢性肾病",
+      "晕动病",
+      "注射液"
+    ],
+    "graph_stage_out": 6,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "药-05_胃肠与止吐药.md",
+        "5.1.2 片剂（犬）",
+        0.9199625778979128
+      ],
+      [
+        2,
+        "药-05_胃肠与止吐药.md",
+        "5.1 枸橼酸马罗匹坦（Maropitant Citrate）",
+        0.7810340238540088
+      ],
+      [
+        3,
+        "药-05_胃肠与止吐药.md",
+        "5.1.L 标签说明书要点（原文提炼，英文术语与剂量保留）",
+        0.6784955760867688
+      ],
+      [
+        4,
+        "药-05_胃肠与止吐药.md",
+        "5.1.1 注射液",
+        0.6606241895744447
+      ],
+      [
+        5,
+        "药-05_胃肠与止吐药.md",
+        "5.1.1 注射液",
+        0.6329727016133154
+      ],
+      [
+        6,
+        "药-05_胃肠与止吐药.md",
+        "5.2 米氮平透皮膏（Mirtazapine，商品名 Mirataz，猫）",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_TRUNCATED"
+    ]
+  },
+  {
+    "query": "犬瘟热怎么检测？",
+    "next_hops": [
+      "MLV 疫苗",
+      "MLV疫苗",
+      "PCR检查",
+      "应激",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "流涎过多",
+      "犬用核心MLV 疫苗",
+      "犬瘟热病毒",
+      "肠外疫苗",
+      "血清学检测",
+      "诺卡氏病",
+      "载体疫苗"
+    ],
+    "graph_stage_out": 23,
+    "graph_only": [
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.8433723110038086,
+        0.8433723110038086
+      ]
+    ],
+    "final_docs": [
+      [
+        1,
+        "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+        "3.6  传染病筛查",
+        0.8944634190080633
+      ],
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.8433723110038086
+      ],
+      [
+        3,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.8265712543489874
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.8242740057386369
+      ],
+      [
+        5,
+        "中国兽药典.pdf",
+        "4成品检验",
+        0.8229756486069194
+      ],
+      [
+        6,
+        "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+        "3.5  SNAP cPL",
+        null
+      ],
+      [
+        7,
+        "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+        "4.影像学检查",
+        null
+      ],
+      [
+        8,
+        "猫狗疫苗接种指南.pdf",
+        "我听说猫“过度接种疫苗”有时会导致慢性肾病（CKD）。这是真的吗？",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "犬瘟热和血清学检测有什么关系？",
+    "next_hops": [
+      "MLV 疫苗",
+      "MLV疫苗",
+      "PCR检查",
+      "应激",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "流涎过多",
+      "犬用核心MLV 疫苗",
+      "犬瘟热病毒",
+      "肠外疫苗",
+      "血清学检测",
+      "诺卡氏病",
+      "载体疫苗"
+    ],
+    "graph_stage_out": 23,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.9022821486825892
+      ],
+      [
+        2,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.8968307251713893
+      ],
+      [
+        3,
+        "猫狗疫苗接种指南.pdf",
+        "母源抗体对免疫接种的影响",
+        0.8898724710521139
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.867709810551841
+      ],
+      [
+        5,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        0.7836109064015659
+      ],
+      [
+        6,
+        "猫狗疫苗接种指南.pdf",
+        "我听说猫“过度接种疫苗”有时会导致慢性肾病（CKD）。这是真的吗？",
+        null
+      ],
+      [
+        7,
+        "猫狗疫苗接种指南.pdf",
+        "血清学或“滴度”检测确定动物是否具有疾病保护能力的相关问题",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "巨食管症会造成食道扩张吗？",
+    "next_hops": [
+      "反流",
+      "尸检",
+      "弓蛔虫病",
+      "组织病理学检查"
+    ],
+    "graph_stage_out": 8,
+    "graph_only": [
+      [
+        5,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        0.6145746897774573,
+        0.6145746897774573
+      ]
+    ],
+    "final_docs": [
+      [
+        1,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "1 | Introduction",
+        0.8570904880829959
+      ],
+      [
+        2,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.8169284604393181
+      ],
+      [
+        3,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.7165656751558176
+      ],
+      [
+        4,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        0.6310476066235459
+      ],
+      [
+        5,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        0.6145746897774573
+      ],
+      [
+        6,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        null
+      ],
+      [
+        7,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "巨食管症会反流吗？",
+    "next_hops": [
+      "反流",
+      "尸检",
+      "弓蛔虫病",
+      "组织病理学检查"
+    ],
+    "graph_stage_out": 8,
+    "graph_only": [
+      [
+        2,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.7288657209759117,
+        0.7288657209759117
+      ],
+      [
+        5,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        0.5501886291258904,
+        0.5501886291258904
+      ]
+    ],
+    "final_docs": [
+      [
+        1,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "1 | Introduction",
+        0.7672880504923718
+      ],
+      [
+        2,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.7288657209759117
+      ],
+      [
+        3,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        0.6119023461029852
+      ],
+      [
+        4,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "References",
+        0.5838641406141788
+      ],
+      [
+        5,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        0.5501886291258904
+      ],
+      [
+        6,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        null
+      ],
+      [
+        7,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "巨食管症可能和什么寄生虫有关？",
+    "next_hops": [
+      "反流",
+      "尸检",
+      "弓蛔虫病",
+      "组织病理学检查"
+    ],
+    "graph_stage_out": 8,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.9581786871395027
+      ],
+      [
+        2,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        0.9546794065076654
+      ],
+      [
+        3,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+        0.9490098688970392
+      ],
+      [
+        4,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "1 | Introduction",
+        0.9266862511065901
+      ],
+      [
+        5,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        0.9116860472423894
+      ],
+      [
+        6,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "3 | Discussion",
+        null
+      ],
+      [
+        7,
+        "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+        "2 | Case Presentation",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "犬瘟热会精神不好吗？",
+    "next_hops": [
+      "MLV 疫苗",
+      "MLV疫苗",
+      "PCR检查",
+      "应激",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "流涎过多",
+      "犬用核心MLV 疫苗",
+      "犬瘟热病毒",
+      "肠外疫苗",
+      "血清学检测",
+      "诺卡氏病",
+      "载体疫苗"
+    ],
+    "graph_stage_out": 23,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+        "2.1体格检查",
+        0.7772746624311134
+      ],
+      [
+        2,
+        "中国兽药典.pdf",
+        "2毒种",
+        0.7625861185800685
+      ],
+      [
+        3,
+        "中国兽药典.pdf",
+        "4成品检验",
+        0.6652457777618203
+      ],
+      [
+        4,
+        "册-05_中毒与急救.md",
+        "热射病（中暑）",
+        0.6069336129663883
+      ],
+      [
+        5,
+        "一例犬利什曼病的诊断和治疗.pdf",
+        "7.3  临床症状",
+        0.5740727004621266
+      ],
+      [
+        6,
+        "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+        "2.2 B超检查",
+        null
+      ],
+      [
+        7,
+        "中国兽药典.pdf",
+        "3生产用原辅料",
+        null
+      ],
+      [
+        8,
+        "中国兽药典.pdf",
+        "4.6 病毒含量测定",
+        null
+      ],
+      [
+        9,
+        "册-05_中毒与急救.md",
+        "出血",
+        null
+      ],
+      [
+        10,
+        "册-05_中毒与急救.md",
+        "意识丧失且无呼吸",
+        null
+      ],
+      [
+        11,
+        "一例犬利什曼病的诊断和治疗.pdf",
+        "7.2 传播媒介",
+        null
+      ],
+      [
+        12,
+        "一例犬利什曼病的诊断和治疗.pdf",
+        "7.4  临床诊断",
+        null
+      ]
+    ],
+    "warnings": []
+  },
+  {
+    "query": "犬瘟热会拉血便吗？",
+    "next_hops": [
+      "MLV 疫苗",
+      "MLV疫苗",
+      "PCR检查",
+      "应激",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "流涎过多",
+      "犬用核心MLV 疫苗",
+      "犬瘟热病毒",
+      "肠外疫苗",
+      "血清学检测",
+      "诺卡氏病",
+      "载体疫苗"
+    ],
+    "graph_stage_out": 23,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "中国兽药典.pdf",
+        "2毒种",
+        0.7574177627436025
+      ],
+      [
+        2,
+        "中国兽药典.pdf",
+        "4成品检验",
+        0.7075053896832149
+      ],
+      [
+        3,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "4. 治疗及转归",
+        0.6236723766601063
+      ],
+      [
+        4,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "1. 病例介绍",
+        0.5506401481263046
+      ],
+      [
+        5,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "5.2 体格检查",
+        0.46583882233298934
+      ],
+      [
+        6,
+        "中国兽药典.pdf",
+        "3生产用原辅料",
+        null
+      ],
+      [
+        7,
+        "中国兽药典.pdf",
+        "4.6 病毒含量测定",
+        null
+      ],
+      [
+        8,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "3. 诊断",
+        null
+      ],
+      [
+        9,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "5. 讨论",
+        null
+      ],
+      [
+        10,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "前言",
+        null
+      ],
+      [
+        11,
+        "一例犬免疫性血小板减少症的病理分析报告.pdf",
+        "2.1 体格检查",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_BUDGET_EXCEEDED"
+    ]
+  },
+  {
+    "query": "犬瘟热和什么疫苗有关？",
+    "next_hops": [
+      "MLV 疫苗",
+      "MLV疫苗",
+      "PCR检查",
+      "应激",
+      "核心MLV疫苗",
+      "核心疫苗",
+      "流涎过多",
+      "犬用核心MLV 疫苗",
+      "犬瘟热病毒",
+      "肠外疫苗",
+      "血清学检测",
+      "诺卡氏病",
+      "载体疫苗"
+    ],
+    "graph_stage_out": 23,
+    "graph_only": [],
+    "final_docs": [
+      [
+        1,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        0.8608383962497338
+      ],
+      [
+        2,
+        "册-06_疫苗与免疫程序.md",
+        "6.5 犬：核心与非核心疫苗",
+        0.8272548354774318
+      ],
+      [
+        3,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        0.8222349693762236
+      ],
+      [
+        4,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        0.8217398603476812
+      ],
+      [
+        5,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        0.8101937581992236
+      ],
+      [
+        6,
+        "猫狗疫苗接种指南.pdf",
+        "执行摘要",
+        null
+      ],
+      [
+        7,
+        "猫狗疫苗接种指南.pdf",
+        "宠物犬核心疫苗",
+        null
+      ]
+    ],
+    "warnings": [
+      "NEIGHBOR_TRUNCATED"
+    ]
+  }
+]

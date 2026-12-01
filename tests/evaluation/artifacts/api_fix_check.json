@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-11-27T20:33:02+0800",
+  "summary": {
+    "total": 4,
+    "passed": 2,
+    "failed": 2
+  },
+  "results": [
+    {
+      "id": "F03",
+      "name": "错误密码 401 / 无 token 401（修正测试客户端）",
+      "passed": true,
+      "detail": {
+        "bad_password": 401,
+        "no_token": 401
+      }
+    },
+    {
+      "id": "F16",
+      "name": "不同会话并发均完成（修正会话隔离）",
+      "passed": true,
+      "detail": {
+        "codes": {
+          "a": 200,
+          "b": 200
+        },
+        "statuses": {
+          "a": "completed",
+          "b": "completed"
+        }
+      }
+    },
+    {
+      "id": "F10",
+      "name": "幂等冲突：流式/非流式均返回 409 IDEMPOTENCY_CONFLICT",
+      "passed": false,
+      "detail": {
+        "stream": {
+          "http": 200,
+          "code": null,
+          "body": "{\"message_id\":\"daef0d3f-f537-4839-8dad-11996731730f\",\"client_message_id\":\"9bc59839-cd3a-45f0-92ac-dbfcc052b54b\",\"run_id\":\"4112f7ac-4982-5d6b-aea7-d09e2f1b44b4\",\"turn_id\":\"01a21cfe-2342-73cb-84c3-629f0"
+        },
+        "sync": {
+          "http": 500,
+          "code": "INTERNAL",
+          "body": "{\"error\":{\"code\":\"INTERNAL\",\"message\":\"服务内部错误\",\"user_visible\":false,\"retryable\":false,\"details\":{},\"request_id\":\"req_01a21cfe5aff70ffacdc218e9f41ee1d\"}}"
+        }
+      }
+    },
+    {
+      "id": "F20",
+      "name": "SSE 重复事件抽查：10 次短回答无重复 id / 正文一致",
+      "passed": false,
+      "detail": {
+        "runs_with_duplicates": 3,
+        "runs_text_mismatch": 0,
+        "runs": [
+          {
+            "run": 1,
+            "events": 219,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 219,
+            "sse_chars": 242,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 2,
+            "events": 312,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 312,
+            "sse_chars": 275,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 3,
+            "events": 143,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 143,
+            "sse_chars": 153,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 4,
+            "events": 80,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 80,
+            "sse_chars": 64,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 5,
+            "events": 87,
+            "duplicate_ids": 1,
+            "duplicate_types": {
+              "run.started": 2
+            },
+            "seq_min": 1,
+            "seq_max": 86,
+            "sse_chars": 36,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 6,
+            "events": 70,
+            "duplicate_ids": 1,
+            "duplicate_types": {
+              "turn.started": 2
+            },
+            "seq_min": 1,
+            "seq_max": 69,
+            "sse_chars": 36,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 7,
+            "events": 49,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 49,
+            "sse_chars": 40,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 8,
+            "events": 78,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 78,
+            "sse_chars": 36,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 9,
+            "events": 177,
+            "duplicate_ids": 0,
+            "duplicate_types": {},
+            "seq_min": 1,
+            "seq_max": 177,
+            "sse_chars": 58,
+            "sse_matches_last_assistant": true
+          },
+          {
+            "run": 10,
+            "events": 76,
+            "duplicate_ids": 1,
+            "duplicate_types": {
+              "turn.started": 2
+            },
+            "seq_min": 1,
+            "seq_max": 75,
+            "sse_chars": 50,
+            "sse_matches_last_assistant": true
+          }
+        ]
+      }
+    }
+  ]
+}

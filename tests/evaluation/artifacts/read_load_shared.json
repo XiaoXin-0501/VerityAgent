@@ -1,0 +1,26 @@
+{
+  "health": {
+    "url": "http://127.0.0.1:8000/api/v1/health",
+    "total": 300,
+    "concurrency": 20,
+    "wall_s": 0.307,
+    "rps": 977.65,
+    "p50": 14.0,
+    "p95": 50.6,
+    "p99": 72.1,
+    "max": 73.8,
+    "errors": 0
+  },
+  "conversations": {
+    "url": "http://127.0.0.1:8000/api/v1/conversations?limit=20",
+    "total": 300,
+    "concurrency": 20,
+    "wall_s": 0.551,
+    "rps": 544.4,
+    "p50": 35.0,
+    "p95": 49.0,
+    "p99": 60.3,
+    "max": 64.1,
+    "errors": 0
+  }
+}

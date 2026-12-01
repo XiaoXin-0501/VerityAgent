@@ -529,8 +529,9 @@ class DefaultRetrievalPipeline:
                 output_count=len(recalled.bm25) + len(recalled.vector),
             )
 
-        # 5) 图扩展：先拿 next-hop 实体，再用它做 BM25/vector 召回。
-        graph_bm25, graph_vector = await self._expand_graph(
+        # 5) 图扩展：v2 直接取 next-hop 关系的证据 chunk_id 并补水；
+        #    旧实现则返回 next-hop 实体名，再走 BM25/向量召回（兼容降级）。
+        graph_chunks = await self._expand_graph(
             analysis=analysis,
             request=request,
             authorized_kbs=authorized_kbs,
@@ -544,12 +545,7 @@ class DefaultRetrievalPipeline:
         # 6) 文档状态/文档级权限过滤；图候选和主候选都必须过。
         status_started = time.perf_counter()
         all_candidates = _dedupe_ranking(
-            [
-                *recalled.bm25,
-                *recalled.vector,
-                *graph_bm25,
-                *graph_vector,
-            ]
+            [*recalled.bm25, *recalled.vector, *graph_chunks]
         )
         allowed_ids, status_metadata = await self._filter_documents(
             all_candidates,
@@ -559,8 +555,9 @@ class DefaultRetrievalPipeline:
         )
         bm25 = [item for item in recalled.bm25 if item.chunk_id in allowed_ids]
         vector = [item for item in recalled.vector if item.chunk_id in allowed_ids]
-        graph_bm25 = [item for item in graph_bm25 if item.chunk_id in allowed_ids]
-        graph_vector = [item for item in graph_vector if item.chunk_id in allowed_ids]
+        graph_chunks = [
+            item for item in graph_chunks if item.chunk_id in allowed_ids
+        ]
         _stage(
             stages,
             RetrievalStage.DOC_STATUS,
@@ -573,23 +570,18 @@ class DefaultRetrievalPipeline:
         base_ids = {item.chunk_id for item in [*bm25, *vector]}
         graph_only_ids = {
             item.chunk_id
-            for item in [*graph_bm25, *graph_vector]
+            for item in graph_chunks
             if item.chunk_id not in base_ids
         }
 
-        # 7) RRF：两路基础召回 + 两路图召回；alpha 只调 BM25/vector 权重。
+        # 7) RRF：两路基础召回 + 一路图证据召回；alpha 只调 BM25/vector 权重。
         fusion_started = time.perf_counter()
-        rankings = [bm25, vector, graph_bm25, graph_vector]
-        weights = [
-            1.0 - hybrid.alpha,
-            hybrid.alpha,
-            (1.0 - hybrid.alpha) * _GRAPH_RRF_WEIGHT,
-            hybrid.alpha * _GRAPH_RRF_WEIGHT,
-        ]
+        rankings = [bm25, vector, graph_chunks]
+        weights = [1.0 - hybrid.alpha, hybrid.alpha, _GRAPH_RRF_WEIGHT]
         if request.mode.value == "bm25":
-            weights = [1.0, 0.0, _GRAPH_RRF_WEIGHT, 0.0]
+            weights = [1.0, 0.0, _GRAPH_RRF_WEIGHT]
         elif request.mode.value == "vector":
-            weights = [0.0, 1.0, 0.0, _GRAPH_RRF_WEIGHT]
+            weights = [0.0, 1.0, _GRAPH_RRF_WEIGHT]
         fused = rrf_fuse(
             rankings,
             key=lambda item: item.chunk_id,
@@ -1071,10 +1063,10 @@ class DefaultRetrievalPipeline:
         warnings: list[RetrievalWarning],
         stages: list[RetrievalStageTrace],
         trace_id: str | None = None,
-    ) -> tuple[list[RetrievedChunk], list[RetrievedChunk]]:
-        """执行可选图扩展；返回图召回的 BM25/向量候选。"""
+    ) -> list[RetrievedChunk]:
+        """执行可选图扩展；v2 直接返回图证据 chunk，旧 expander 兼容召回。"""
         if not policy.enabled:
-            return [], []
+            return []
         started = time.perf_counter()
         if self.graph_expander is None:
             warnings.append(
@@ -1092,7 +1084,7 @@ class DefaultRetrievalPipeline:
                 output_count=0,
                 metadata={"skipped": True},
             )
-            return [], []
+            return []
         if not analysis.entities:
             warnings.append(
                 _warning(
@@ -1109,7 +1101,7 @@ class DefaultRetrievalPipeline:
                 output_count=0,
                 metadata={"skipped": True},
             )
-            return [], []
+            return []
         # 最后一道黑名单：即使调用方绕过了 query 分析，也不把噪声/运维
         # 黑名单实体送进图查询。画像 noise_terms 已在 _analyze 阶段处理。
         seeds = [
@@ -1137,8 +1129,138 @@ class DefaultRetrievalPipeline:
                 output_count=0,
                 metadata={"skipped": True, "filtered": len(analysis.entities)},
             )
-            return [], []
+            return []
 
+        # v2：Neo4j 直接返回 next-hop 关系证据 chunk_id，再按 id 补水；
+        # 不再把 next-hop 当成新 query 做 BM25/向量召回。
+        expand_chunks = getattr(self.graph_expander, "expand_chunks", None)
+        if callable(expand_chunks):
+            try:
+                refs = await expand_chunks(
+                    seed_entities=seeds,
+                    kb_ids=[str(item) for item in authorized_kbs],
+                    policy=policy,
+                    trace_id=trace_id,
+                )
+            except Exception as exc:  # noqa: BLE001 - 图扩展可降级
+                refs = []
+                warnings.append(
+                    _warning(
+                        RetrievalWarningCode.GRAPH_FAILED,
+                        "图证据 chunk 扩展失败，已跳过图候选",
+                        stage=RetrievalStage.GRAPH,
+                        details={"cause": str(exc)},
+                    )
+                )
+            last_error = getattr(self.graph_expander, "last_error", None)
+            if last_error:
+                warnings.append(
+                    _warning(
+                        RetrievalWarningCode.GRAPH_FAILED,
+                        "图证据 chunk 扩展失败，已跳过图候选",
+                        stage=RetrievalStage.GRAPH,
+                        details={"cause": str(last_error)},
+                    )
+                )
+            if not refs:
+                if not last_error:
+                    warnings.append(
+                        _warning(
+                            RetrievalWarningCode.GRAPH_LOW_EVIDENCE,
+                            "seed 实体没有满足证据阈值的证据 chunk",
+                            stage=RetrievalStage.GRAPH,
+                        )
+                    )
+                _stage(
+                    stages,
+                    RetrievalStage.GRAPH,
+                    started,
+                    input_count=len(seeds),
+                    output_count=0,
+                    metadata={
+                        "mode": "chunk_refs",
+                        "seed_source": analysis.seed_source,
+                        "next_hops": [],
+                        "chunk_refs": 0,
+                        "chunks": 0,
+                        "filtered_seeds": len(analysis.entities) - len(seeds),
+                    },
+                )
+                return []
+
+            ref_ids = [item.chunk_id for item in refs]
+            try:
+                chunks = await self.recaller.fetch_chunks_by_ids(
+                    ref_ids,
+                    kb_ids=authorized_kbs,
+                )
+            except Exception as exc:  # noqa: BLE001 - 补水失败可降级
+                chunks = []
+                warnings.append(
+                    _warning(
+                        RetrievalWarningCode.GRAPH_FAILED,
+                        "图证据 chunk 补水失败，已跳过图候选",
+                        stage=RetrievalStage.GRAPH,
+                        details={"cause": str(exc)},
+                    )
+                )
+            ref_by_id = {item.chunk_id: item for item in refs}
+            hydrated: list[RetrievedChunk] = []
+            for chunk in chunks:
+                ref = ref_by_id.get(chunk.chunk_id)
+                if ref is None:
+                    continue
+                metadata = dict(chunk.metadata)
+                metadata.update(
+                    {
+                        "graph_source": "neo4j_evidence",
+                        "graph_next_hop": ref.next_hop_name,
+                        "graph_relation": ref.relation,
+                        "graph_evidence_count": ref.evidence_count,
+                    }
+                )
+                hydrated.append(chunk.model_copy(update={"metadata": metadata}))
+            missing = max(0, len(refs) - len(hydrated))
+            if not hydrated:
+                warnings.append(
+                    _warning(
+                        RetrievalWarningCode.GRAPH_LOW_EVIDENCE,
+                        "图证据 chunk 补水为空",
+                        stage=RetrievalStage.GRAPH,
+                        details={"missing": missing},
+                    )
+                )
+            elif missing:
+                warnings.append(
+                    _warning(
+                        RetrievalWarningCode.GRAPH_LOW_EVIDENCE,
+                        "部分图证据 chunk 补水缺失",
+                        stage=RetrievalStage.GRAPH,
+                        details={"missing": missing, "resolved": len(hydrated)},
+                    )
+                )
+            next_hops = sorted(
+                {item.next_hop_name for item in refs if item.next_hop_name}
+            )
+            _stage(
+                stages,
+                RetrievalStage.GRAPH,
+                started,
+                input_count=len(seeds),
+                output_count=len(hydrated),
+                metadata={
+                    "mode": "chunk_refs",
+                    "seed_source": analysis.seed_source,
+                    "next_hops": next_hops,
+                    "chunk_refs": len(refs),
+                    "chunks": len(hydrated),
+                    "missing": missing,
+                    "filtered_seeds": len(analysis.entities) - len(seeds),
+                },
+            )
+            return hydrated
+
+        # ---- 兼容旧 GraphExpander：next-hop 实体名 → BM25/向量召回 ----
         try:
             next_hops = await self.graph_expander.expand(
                 seed_entities=seeds,
@@ -1175,8 +1297,7 @@ class DefaultRetrievalPipeline:
                 )
             )
 
-        graph_bm25: list[RetrievedChunk] = []
-        graph_vector: list[RetrievedChunk] = []
+        graph_chunks: list[RetrievedChunk] = []
         failures = 0
         for next_hop in next_hops:
             try:
@@ -1194,8 +1315,8 @@ class DefaultRetrievalPipeline:
                 logger.warning("图 next-hop 召回失败 %s: %s", next_hop, exc)
                 continue
             warnings.extend(recalled.issues)
-            graph_bm25.extend(recalled.bm25)
-            graph_vector.extend(recalled.vector)
+            graph_chunks.extend(recalled.bm25)
+            graph_chunks.extend(recalled.vector)
         if next_hops and failures == len(next_hops):
             warnings.append(
                 _warning(
@@ -1204,8 +1325,7 @@ class DefaultRetrievalPipeline:
                     stage=RetrievalStage.GRAPH,
                 )
             )
-        graph_bm25 = _dedupe_ranking(graph_bm25)
-        graph_vector = _dedupe_ranking(graph_vector)
+        graph_chunks = _dedupe_ranking(graph_chunks)
         _stage(
             stages,
             RetrievalStage.GRAPH,
@@ -1213,13 +1333,14 @@ class DefaultRetrievalPipeline:
             input_count=len(seeds),
             output_count=len(next_hops),
             metadata={
+                "mode": "legacy_entity_recall",
                 "seed_source": analysis.seed_source,
                 "next_hops": next_hops,
-                "candidates": len(graph_bm25) + len(graph_vector),
+                "candidates": len(graph_chunks),
                 "filtered_seeds": len(analysis.entities) - len(seeds),
             },
         )
-        return graph_bm25, graph_vector
+        return graph_chunks
 
     # ——————————————————— 文档过滤 ———————————————————
 

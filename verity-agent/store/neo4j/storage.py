@@ -197,8 +197,9 @@ class GraphStore:
     ) -> list[dict[str, Any]]:
         """在允许的知识库集合内做 1 跳强关系扩展；不返回 chunk。
 
-        跨库语义：查询在授权 KB 集合内统一执行，seed 与下一跳都从集合中取；
-        下一跳实体仍由 RetrievalPipeline 到全部授权 KB 召回 chunk。
+        跨库语义：查询在授权 KB 集合内统一执行，seed 与下一跳都从集合中取。
+        该接口只返回实体名，供旧版 Retriever 兼容路径使用；v2 优先使用
+        ``expand_next_hop_chunks`` 直接取关系证据 chunk。
         关系类型不做画像枚举限制；``hub_as_intermediate=False`` 时排除
         ``is_hub=true``。
         """
@@ -223,6 +224,65 @@ class GraphStore:
                    n.name AS next_hop_name,
                    rel.evidence_count AS evidence_count
             ORDER BY evidence_count DESC
+            LIMIT $limit
+            """,
+            {
+                "seed": seed,
+                "kb_ids": ids,
+                "min_evidence": min_evidence,
+                "limit": limit,
+                "hub_as_intermediate": bool(hub_as_intermediate),
+            },
+        )
+
+    async def expand_next_hop_chunks(
+        self,
+        *,
+        seed: str,
+        kb_ids: Iterable[str],
+        min_evidence: int = 2,
+        limit: int = 200,
+        hub_as_intermediate: bool = False,
+    ) -> list[dict[str, Any]]:
+        """返回 next-hop 关系的证据 chunk_id，而不是重新做文本召回。
+
+        Cypher 逻辑：
+
+        - seed Keyword → 关系 Relation → next-hop Keyword；
+        - next-hop ``MENTIONED_IN`` ChunkRef；
+        - 只保留同时通过 ``EVIDENCE_FOR`` 支撑该关系的 chunk，确保图证据
+          与关系一一对应；
+        - 仍按 ``min_evidence`` 过滤关系，跨 KB 查询语义与
+          ``expand_next_hops`` 一致。
+
+        返回字段包含 seed/next-hop 名、关系、证据数与 ``chunk_id/doc_id``；
+        正文由 Retriever 用 chunk_id 批量从 Weaviate 补水，图库不保存正文。
+        """
+        ids = list(dict.fromkeys(str(item) for item in kb_ids if item))
+        if not ids:
+            return []
+        return await self._read(
+            """
+            MATCH (k:Keyword {name: $seed})
+            WHERE k.kb_id IN $kb_ids
+            MATCH (k)-[:SUBJECT_OF|OBJECT_OF]-(rel:Relation)
+            WHERE rel.kb_id IN $kb_ids
+              AND coalesce(rel.evidence_count, 0) >= $min_evidence
+            MATCH (rel)-[:SUBJECT_OF|OBJECT_OF]-(n:Keyword)
+            WHERE n.kb_id IN $kb_ids
+              AND n <> k
+              AND ($hub_as_intermediate OR coalesce(n.is_hub, false) = false)
+            MATCH (n)-[:MENTIONED_IN]->(c:ChunkRef)
+            MATCH (c)-[:EVIDENCE_FOR]->(rel)
+            RETURN k.name AS seed_name,
+                   k.kb_id AS seed_kb_id,
+                   rel.relation AS relation,
+                   n.kb_id AS next_hop_kb_id,
+                   n.name AS next_hop_name,
+                   rel.evidence_count AS evidence_count,
+                   c.chunk_id AS chunk_id,
+                   c.doc_id AS doc_id
+            ORDER BY evidence_count DESC, next_hop_name, chunk_id
             LIMIT $limit
             """,
             {

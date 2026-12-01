@@ -1,0 +1,367 @@
+{
+  "read_load": {
+    "health": {
+      "url": "http://127.0.0.1:8000/api/v1/health",
+      "total": 100,
+      "concurrency": 20,
+      "wall_s": 0.431,
+      "rps": 232.05,
+      "latency_ms": {
+        "n": 100,
+        "mean": 79.1,
+        "p50": 80.0,
+        "p95": 103.2,
+        "p99": 112.1,
+        "max": 114.9
+      },
+      "errors": 0,
+      "error_samples": []
+    },
+    "conversations": {
+      "url": "http://127.0.0.1:8000/api/v1/conversations?limit=20",
+      "total": 100,
+      "concurrency": 20,
+      "wall_s": 0.49,
+      "rps": 204.18,
+      "latency_ms": {
+        "n": 100,
+        "mean": 90.3,
+        "p50": 89.4,
+        "p95": 116.8,
+        "p99": 123.1,
+        "max": 127.0
+      },
+      "errors": 0,
+      "error_samples": []
+    }
+  },
+  "setup_s": 27.32,
+  "agent_sequential": {
+    "wall_s": 22.23,
+    "concurrency": 2,
+    "completed": 2,
+    "errors": 0,
+    "duration_ms": {
+      "n": 2,
+      "mean": 11905.6,
+      "p50": 1645.1,
+      "p95": 22166.2,
+      "p99": 22166.2,
+      "max": 22166.2
+    },
+    "ttft_ms": {
+      "n": 2,
+      "mean": 1544.7,
+      "p50": 1488.7,
+      "p95": 1600.6,
+      "p99": 1600.6,
+      "max": 1600.6
+    },
+    "input_tokens": 41664,
+    "output_tokens": 3525,
+    "cached_tokens": 29312,
+    "results": [
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1488.7,
+        "duration_ms": 22166.2,
+        "wall_ms": 22225.9,
+        "answer_chars": 2087,
+        "search_kb_calls": 5,
+        "input_tokens": 36476,
+        "output_tokens": 3451,
+        "cached_tokens": 25728,
+        "error": null
+      },
+      {
+        "kind": "light",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1600.6,
+        "duration_ms": 1645.1,
+        "wall_ms": 1659.3,
+        "answer_chars": 1,
+        "search_kb_calls": 0,
+        "input_tokens": 5188,
+        "output_tokens": 74,
+        "cached_tokens": 3584,
+        "error": null
+      }
+    ]
+  },
+  "agent_concurrent_4_heavy": {
+    "wall_s": 42.62,
+    "concurrency": 4,
+    "completed": 4,
+    "errors": 0,
+    "duration_ms": {
+      "n": 4,
+      "mean": 39519.4,
+      "p50": 40998.7,
+      "p95": 42544.4,
+      "p99": 42544.4,
+      "max": 42544.4
+    },
+    "ttft_ms": {
+      "n": 4,
+      "mean": 1743.0,
+      "p50": 1882.0,
+      "p95": 1951.9,
+      "p99": 1951.9,
+      "max": 1951.9
+    },
+    "input_tokens": 148570,
+    "output_tokens": 22595,
+    "cached_tokens": 102528,
+    "results": [
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1441.7,
+        "duration_ms": 42544.4,
+        "wall_ms": 42611.9,
+        "answer_chars": 2212,
+        "search_kb_calls": 5,
+        "input_tokens": 51292,
+        "output_tokens": 6380,
+        "cached_tokens": 36864,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1696.3,
+        "duration_ms": 40998.7,
+        "wall_ms": 41051.4,
+        "answer_chars": 2089,
+        "search_kb_calls": 4,
+        "input_tokens": 37642,
+        "output_tokens": 5787,
+        "cached_tokens": 26624,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1882.0,
+        "duration_ms": 39527.8,
+        "wall_ms": 39606.7,
+        "answer_chars": 2513,
+        "search_kb_calls": 6,
+        "input_tokens": 34280,
+        "output_tokens": 5304,
+        "cached_tokens": 24320,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1951.9,
+        "duration_ms": 35006.9,
+        "wall_ms": 35093.2,
+        "answer_chars": 2471,
+        "search_kb_calls": 5,
+        "input_tokens": 25356,
+        "output_tokens": 5124,
+        "cached_tokens": 14720,
+        "error": null
+      }
+    ]
+  },
+  "agent_concurrent_8_mixed": {
+    "wall_s": 39.73,
+    "concurrency": 8,
+    "completed": 8,
+    "errors": 0,
+    "duration_ms": {
+      "n": 8,
+      "mean": 16514.3,
+      "p50": 21687.5,
+      "p95": 39678.8,
+      "p99": 39678.8,
+      "max": 39678.8
+    },
+    "ttft_ms": {
+      "n": 8,
+      "mean": 1780.0,
+      "p50": 1923.8,
+      "p95": 2313.7,
+      "p99": 2313.7,
+      "max": 2313.7
+    },
+    "input_tokens": 178999,
+    "output_tokens": 19745,
+    "cached_tokens": 122880,
+    "results": [
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 2033.7,
+        "duration_ms": 39640.9,
+        "wall_ms": 39687.9,
+        "answer_chars": 2388,
+        "search_kb_calls": 5,
+        "input_tokens": 58104,
+        "output_tokens": 6117,
+        "cached_tokens": 41344,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 2090.7,
+        "duration_ms": 21687.5,
+        "wall_ms": 21732.6,
+        "answer_chars": 2193,
+        "search_kb_calls": 5,
+        "input_tokens": 23749,
+        "output_tokens": 3270,
+        "cached_tokens": 14080,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1692.2,
+        "duration_ms": 39678.8,
+        "wall_ms": 39728.2,
+        "answer_chars": 2001,
+        "search_kb_calls": 6,
+        "input_tokens": 52209,
+        "output_tokens": 5907,
+        "cached_tokens": 37632,
+        "error": null
+      },
+      {
+        "kind": "heavy",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 2313.7,
+        "duration_ms": 24469.9,
+        "wall_ms": 24496.1,
+        "answer_chars": 2596,
+        "search_kb_calls": 7,
+        "input_tokens": 24571,
+        "output_tokens": 4135,
+        "cached_tokens": 15488,
+        "error": null
+      },
+      {
+        "kind": "light",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1378.1,
+        "duration_ms": 1615.4,
+        "wall_ms": 1664.3,
+        "answer_chars": 1,
+        "search_kb_calls": 0,
+        "input_tokens": 4987,
+        "output_tokens": 85,
+        "cached_tokens": 3584,
+        "error": null
+      },
+      {
+        "kind": "light",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1587.2,
+        "duration_ms": 1646.2,
+        "wall_ms": 1669.9,
+        "answer_chars": 1,
+        "search_kb_calls": 0,
+        "input_tokens": 5101,
+        "output_tokens": 74,
+        "cached_tokens": 3584,
+        "error": null
+      },
+      {
+        "kind": "light",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1923.8,
+        "duration_ms": 2111.4,
+        "wall_ms": 2153.5,
+        "answer_chars": 1,
+        "search_kb_calls": 0,
+        "input_tokens": 5126,
+        "output_tokens": 83,
+        "cached_tokens": 3584,
+        "error": null
+      },
+      {
+        "kind": "light",
+        "status": "completed",
+        "http_status": 202,
+        "ttft_ms": 1220.8,
+        "duration_ms": 1264.5,
+        "wall_ms": 1295.0,
+        "answer_chars": 1,
+        "search_kb_calls": 0,
+        "input_tokens": 5152,
+        "output_tokens": 74,
+        "cached_tokens": 3584,
+        "error": null
+      }
+    ]
+  },
+  "generated_at": "2026-11-27T21:18:07+0800",
+  "read_load_keepalive": {
+    "health": {
+      "url": "http://127.0.0.1:8000/api/v1/health",
+      "total": 300,
+      "concurrency": 20,
+      "wall_s": 0.307,
+      "rps": 977.65,
+      "p50": 14.0,
+      "p95": 50.6,
+      "p99": 72.1,
+      "max": 73.8,
+      "errors": 0
+    },
+    "conversations": {
+      "url": "http://127.0.0.1:8000/api/v1/conversations?limit=20",
+      "total": 300,
+      "concurrency": 20,
+      "wall_s": 0.551,
+      "rps": 544.4,
+      "p50": 35.0,
+      "p95": 49.0,
+      "p99": 60.3,
+      "max": 64.1,
+      "errors": 0
+    }
+  },
+  "read_load_concurrency_50": {
+    "health": {
+      "total": 500,
+      "concurrency": 50,
+      "wall_s": 0.387,
+      "rps": 1292.65,
+      "p50": 33.0,
+      "p95": 48.9,
+      "p99": 55.5,
+      "max": 69.6,
+      "errors": 0
+    },
+    "conversations": {
+      "total": 500,
+      "concurrency": 50,
+      "wall_s": 1.186,
+      "rps": 421.54,
+      "p50": 102.0,
+      "p95": 266.1,
+      "p99": 280.5,
+      "max": 286.4,
+      "errors": 0
+    }
+  }
+}

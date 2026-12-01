@@ -1,0 +1,320 @@
+{
+  "version": 1,
+  "description": "VerityAgent 检索质量评估集。ground truth 来自 tests/test-data 原文与已入库文档；expected_docs 为文件名子串，expected_keywords 为答案所需事实关键词（大小写不敏感）。",
+  "queries": [
+    {
+      "id": "RQ01",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "猫慢性肾病（CKD）如何分期，饮食和磷结合剂怎么管理？",
+      "expected_docs": ["册-03_泌尿肾脏内分泌与神经疾病.md"],
+      "expected_keywords": ["IRIS", "肌酐", "SDMA", "磷结合剂", "肾处方粮"]
+    },
+    {
+      "id": "RQ02",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "犬急性胰腺炎的诊断和治疗原则是什么？",
+      "expected_docs": ["册-01_消化系统疾病.md"],
+      "expected_keywords": ["胰腺炎", "补液", "镇痛", "止吐"]
+    },
+    {
+      "id": "RQ03",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "猫肥厚型心肌病继发动脉血栓有哪些表现，如何治疗？",
+      "expected_docs": ["肥厚性心肌病继发动脉血栓.pdf", "册-04_心血管与血液疾病.md"],
+      "expected_keywords": ["动脉血栓", "后肢", "氯吡格雷", "心肌病"]
+    },
+    {
+      "id": "RQ04",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "犬免疫介导性溶血性贫血（IMHA）的一线治疗和血栓预防怎么做？",
+      "expected_docs": ["册-04_心血管与血液疾病.md", "一例犬原发性免疫介导性溶血性贫血的诊治 .pdf"],
+      "expected_keywords": ["糖皮质激素", "氯吡格雷", "阿司匹林", "输血"]
+    },
+    {
+      "id": "RQ05",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "抗凝血灭鼠药中毒用什么解毒，疗程为什么长？",
+      "expected_docs": ["册-05_中毒与急救.md"],
+      "expected_keywords": ["维生素 K1", "血浆", "6–12 小时"]
+    },
+    {
+      "id": "RQ06",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "猫上呼吸道感染综合征的常见病原有哪些？",
+      "expected_docs": ["册-03_泌尿肾脏内分泌与神经疾病.md"],
+      "expected_keywords": ["疱疹病毒", "杯状病毒", "衣原体", "支原体"]
+    },
+    {
+      "id": "RQ07",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "犬传染性气管支气管炎（犬窝咳）的病原和用药原则？",
+      "expected_docs": ["册-03_泌尿肾脏内分泌与神经疾病.md"],
+      "expected_keywords": ["支气管败血波氏杆菌", "副流感", "镇咳", "肺炎"]
+    },
+    {
+      "id": "RQ08",
+      "category": "疾病知识",
+      "language": "zh",
+      "query": "犬瘟热和犬细小病毒病的临床表现有什么区别？",
+      "expected_docs": ["册-01_消化系统疾病.md", "猫狗疫苗接种指南.pdf"],
+      "expected_keywords": ["犬瘟热", "细小病毒", "血便", "发热"]
+    },
+    {
+      "id": "RQ09",
+      "category": "疫苗程序",
+      "language": "zh",
+      "query": "幼犬核心疫苗的首免和加强程序怎么安排？",
+      "expected_docs": ["册-06_疫苗与免疫程序.md", "猫狗疫苗接种指南.pdf"],
+      "expected_keywords": ["6–8 周龄", "16 周龄", "3 年", "加强"]
+    },
+    {
+      "id": "RQ10",
+      "category": "疫苗程序",
+      "language": "zh",
+      "query": "猫核心疫苗包括哪些，幼猫首免持续到几周龄？",
+      "expected_docs": ["册-06_疫苗与免疫程序.md", "猫狗疫苗接种指南.pdf"],
+      "expected_keywords": ["FVRCP", "狂犬", "16–18 周龄", "FeLV"]
+    },
+    {
+      "id": "RQ11",
+      "category": "疫苗程序",
+      "language": "zh",
+      "query": "犬用狂犬疫苗的最低首免年龄和加强程序是什么？",
+      "expected_docs": ["册-06_疫苗与免疫程序.md", "猫狗疫苗接种指南.pdf"],
+      "expected_keywords": ["3 月龄", "1 年", "加强", "灭活"]
+    },
+    {
+      "id": "RQ12",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "甲巯咪唑治疗猫甲亢的起始剂量和最大日剂量是多少？",
+      "expected_docs": ["药-08_内分泌用药.md"],
+      "expected_keywords": ["2.5 mg", "12 小时", "20 mg/日"]
+    },
+    {
+      "id": "RQ13",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "马罗匹坦预防犬急性呕吐的片剂剂量和最长疗程？",
+      "expected_docs": ["药-05_胃肠与止吐药.md"],
+      "expected_keywords": ["2 mg/kg", "5 日", "急性呕吐"]
+    },
+    {
+      "id": "RQ14",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "卡洛芬能否用于猫？犬的推荐剂量是多少？",
+      "expected_docs": ["药-02_抗炎镇痛与NSAID.md"],
+      "expected_keywords": ["仅犬", "不得用于猫", "4.4 mg/kg"]
+    },
+    {
+      "id": "RQ15",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "恩诺沙星对猫有什么特殊眼部风险？犬的推荐剂量是多少？",
+      "expected_docs": ["药-01_抗菌药物.md"],
+      "expected_keywords": ["视网膜", "ABCG2", "5–20 mg/kg"]
+    },
+    {
+      "id": "RQ16",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "奥拉替尼治疗犬特应性皮炎的剂量和疗程？",
+      "expected_docs": ["药-07_皮肤免疫与外用药物.md"],
+      "expected_keywords": ["0.4–0.6 mg/kg", "14 日", "瘙痒"]
+    },
+    {
+      "id": "RQ17",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "苯巴比妥治疗犬癫痫的起始剂量和血药浓度治疗范围？",
+      "expected_docs": ["药-04_麻醉镇静与神经泌尿用药.md"],
+      "expected_keywords": ["2.5 mg/kg", "15–35", "µg/mL"]
+    },
+    {
+      "id": "RQ18",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "氟雷拉纳犬用咀嚼片的给药间隔、最低年龄和体重限制？",
+      "expected_docs": ["药-03_抗寄生虫药.md"],
+      "expected_keywords": ["12 周", "8 周龄", "2 kg"]
+    },
+    {
+      "id": "RQ19",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "匹莫苯丹的适应证、推荐剂量和禁忌证？",
+      "expected_docs": ["药-06_心血管与利尿药.md"],
+      "expected_keywords": ["0.5 mg/kg", "肥厚型心肌病", "充血性心力衰竭"]
+    },
+    {
+      "id": "RQ20",
+      "category": "药物剂量",
+      "language": "zh",
+      "query": "猫用米氮平透皮膏的适应证和给药剂量？",
+      "expected_docs": ["药-05_胃肠与止吐药.md"],
+      "expected_keywords": ["米氮平", "透皮", "猫"]
+    },
+    {
+      "id": "RQ21",
+      "category": "诊断规范",
+      "language": "zh",
+      "query": "猫杯状病毒感染的实验室诊断方法有哪些？",
+      "expected_docs": ["猫杯状病毒感染诊断技术规范.pdf"],
+      "expected_keywords": ["PCR", "荧光PCR", "样本"]
+    },
+    {
+      "id": "RQ22",
+      "category": "诊断规范",
+      "language": "zh",
+      "query": "猫疱疹病毒核酸检测的样本采集和结果判定要求？",
+      "expected_docs": ["猫疱疹病毒感染诊断技术规范.pdf"],
+      "expected_keywords": ["PCR", "样本", "阳性"]
+    },
+    {
+      "id": "RQ23",
+      "category": "诊断规范",
+      "language": "zh",
+      "query": "犬和猫细小病毒 PCR 检测方法及阳性对照如何设置？",
+      "expected_docs": ["犬和猫细小病毒 PCR 检测方法.pdf"],
+      "expected_keywords": ["PCR", "细小病毒", "阳性对照"]
+    },
+    {
+      "id": "RQ24",
+      "category": "诊断规范",
+      "language": "zh",
+      "query": "猫支气管败血波氏菌感染的诊断技术规范要求？",
+      "expected_docs": ["猫支气管败血波氏菌感染诊断技术规范.pdf"],
+      "expected_keywords": ["PCR", "波氏杆菌"]
+    },
+    {
+      "id": "RQ25",
+      "category": "药典标准",
+      "language": "zh",
+      "query": "中国兽药典中恩诺沙星的含量测定方法是什么？",
+      "expected_docs": ["中国兽药典.pdf"],
+      "expected_keywords": ["恩诺沙星", "含量测定"]
+    },
+    {
+      "id": "RQ26",
+      "category": "指南",
+      "language": "zh",
+      "query": "WSAVA 犬猫生殖管理指南对母犬绝育术式有什么建议？",
+      "expected_docs": ["WSAVA 犬猫生殖管理指南.pdf"],
+      "expected_keywords": ["卵巢切除术", "卵巢子宫切除术", "绝育"]
+    },
+    {
+      "id": "RQ27",
+      "category": "指南",
+      "language": "en",
+      "query": "What does the 2025 FelineVMA guideline recommend for periodontal disease and tooth resorption in cats?",
+      "expected_docs": ["lobprise-et-al-2025"],
+      "expected_keywords": ["periodontal", "resorption", "dental"]
+    },
+    {
+      "id": "RQ28",
+      "category": "表格检索",
+      "language": "zh",
+      "query": "犬猫常用心血管药物剂量表，包含匹莫苯丹和呋塞米。",
+      "expected_docs": ["药-06_心血管与利尿药.md"],
+      "expected_keywords": ["匹莫苯丹", "呋塞米", "剂量"]
+    },
+    {
+      "id": "RQ29",
+      "category": "表格检索",
+      "language": "zh",
+      "query": "喹诺酮类药物给药剂量表：恩诺沙星、马波沙星。",
+      "expected_docs": ["药-01_抗菌药物.md"],
+      "expected_keywords": ["恩诺沙星", "马波沙星", "剂量"]
+    },
+    {
+      "id": "RQ30",
+      "category": "表格检索",
+      "language": "zh",
+      "query": "常用止吐药物剂量表：马罗匹坦、昂丹司琼。",
+      "expected_docs": ["药-05_胃肠与止吐药.md"],
+      "expected_keywords": ["马罗匹坦", "昂丹司琼", "剂量"]
+    },
+    {
+      "id": "RQ31",
+      "category": "英文病例",
+      "language": "en",
+      "query": "What are the clinical signs of megaesophagus in cats?",
+      "expected_docs": ["Azargoun"],
+      "expected_keywords": ["regurgitation", "weight loss", "aspiration pneumonia"]
+    },
+    {
+      "id": "RQ32",
+      "category": "英文病例",
+      "language": "en",
+      "query": "What was the diagnosis and outcome of the cat with megaesophagus and toxocariasis?",
+      "expected_docs": ["Azargoun"],
+      "expected_keywords": ["Toxocara", "necropsy", "died", "esophageal"]
+    },
+    {
+      "id": "RQ33",
+      "category": "英文病例",
+      "language": "en",
+      "query": "Which histochemical stains and immunohistochemical markers confirmed mast cell tumor in the Cairo spiny mouse?",
+      "expected_docs": ["Anderson"],
+      "expected_keywords": ["toluidine blue", "Giemsa", "c-kit", "tryptase"]
+    },
+    {
+      "id": "RQ34",
+      "category": "英文病例",
+      "language": "en",
+      "query": "What did the Suga report conclude about FHV-1 modified live vaccine F2 strain and corneal lesions?",
+      "expected_docs": ["Suga"],
+      "expected_keywords": ["F2", "corticosteroid", "corneal", "calicivirus"]
+    },
+    {
+      "id": "RQ35",
+      "category": "英文病例",
+      "language": "en",
+      "query": "What did the Soares case report find about cyclosporine for feline eosinophilic cystitis?",
+      "expected_docs": ["Soares"],
+      "expected_keywords": ["cyclosporine", "eosinophilic cystitis", "cat"]
+    },
+    {
+      "id": "RQ36",
+      "category": "跨语言",
+      "language": "zh",
+      "query": "猫巨食道症（megaesophagus）的常见症状和预后如何？",
+      "expected_docs": ["Azargoun"],
+      "expected_keywords": ["Megaesophagus", "regurgitation", "weight loss", "prognosis"]
+    },
+    {
+      "id": "RQ37",
+      "category": "跨语言",
+      "language": "en",
+      "query": "feline hyperthyroidism methimazole starting dose and monitoring",
+      "expected_docs": ["药-08_内分泌用药.md"],
+      "expected_keywords": ["甲巯咪唑", "2.5 mg", "猫", "TT4"]
+    },
+    {
+      "id": "RQ38",
+      "category": "图谱多跳",
+      "language": "zh",
+      "query": "恩诺沙星适用于哪些感染？",
+      "expected_docs": ["药-01_抗菌药物.md", "册-02_皮肤与耳疾病.md", "册-03_泌尿肾脏内分泌与神经疾病.md"],
+      "expected_keywords": ["泌尿道", "皮肤", "呼吸道"],
+      "entities": ["恩诺沙星", "enrofloxacin"]
+    },
+    {
+      "id": "RQ39",
+      "category": "图谱多跳",
+      "language": "zh",
+      "query": "马罗匹坦有什么作用？",
+      "expected_docs": ["药-05_胃肠与止吐药.md", "册-01_消化系统疾病.md"],
+      "expected_keywords": ["止吐", "呕吐"],
+      "entities": ["马罗匹坦", "maropitant"]
+    }
+  ]
+}

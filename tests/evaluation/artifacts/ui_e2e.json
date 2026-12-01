@@ -1,0 +1,56 @@
+{
+  "base": "http://localhost:5173",
+  "steps": [
+    {
+      "name": "登录页加载",
+      "ok": true,
+      "detail": {
+        "title": "登录 - VerityAgent"
+      },
+      "at": "2026-11-27T12:34:04.738Z"
+    },
+    {
+      "name": "管理员登录成功",
+      "ok": true,
+      "detail": {
+        "url": "http://localhost:5173/"
+      },
+      "at": "2026-11-27T12:34:04.949Z"
+    },
+    {
+      "name": "新建对话",
+      "ok": true,
+      "detail": {
+        "url": "http://localhost:5173/"
+      },
+      "at": "2026-11-27T12:34:06.998Z"
+    },
+    {
+      "name": "发送对话消息",
+      "ok": true,
+      "detail": {},
+      "at": "2026-11-27T12:34:07.043Z"
+    },
+    {
+      "name": "流式回答渲染（含 2.5 mg）",
+      "ok": true,
+      "detail": {
+        "answerMs": 6748,
+        "answerChars": 601,
+        "preview": "起始剂量：甲巯咪唑 2.5 mg，每 12 小时一次（约 0.5 mg/kg 每 12 小时，但按固定片剂给药即 2.5 mg BID）[1]\n\n剂量要点（源自药物分册「药-08 内分泌用药」）：\n\n项目\t内容\n起始剂量\t2.5 mg PO"
+      },
+      "at": "2026-11-27T12:34:13.865Z"
+    },
+    {
+      "name": "知识库管理页渲染",
+      "ok": true,
+      "detail": {
+        "hasKb": true,
+        "hasDoc": true
+      },
+      "at": "2026-11-27T12:34:17.252Z"
+    }
+  ],
+  "console_errors": [],
+  "passed": true
+}

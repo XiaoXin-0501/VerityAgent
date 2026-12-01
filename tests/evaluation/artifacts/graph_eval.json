@@ -1,0 +1,825 @@
+{
+  "generated_at": "2026-11-27T21:56:06+0800",
+  "kb_ids": [
+    "42a14128-3c1c-4ef3-8c6c-c45b2be48f1c",
+    "0a231e1c-c21c-4d1e-b97c-9c07f8a81cb8"
+  ],
+  "seeds": [
+    {
+      "zh": "恩诺沙星",
+      "en": "enrofloxacin",
+      "query": "恩诺沙星适用于哪些感染？",
+      "next_hops": {
+        "恩诺沙星": [
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "drug_class_of",
+            "next_hop_name": "抗菌药",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "下尿路感染",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "呼吸道细菌感染",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "adverse_reaction",
+            "next_hop_name": "失明",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "treated_by",
+            "next_hop_name": "感染性心包炎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "is_a",
+            "next_hop_name": "抗生素",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "treated_by",
+            "next_hop_name": "支气管肺炎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "支气管肺炎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "drug_class_of",
+            "next_hop_name": "氟喹诺酮类",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "drug_class_of",
+            "next_hop_name": "氟喹诺酮类",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "泌尿系感染",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "浅表脓皮病",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "消化道细菌感染",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "深部脓皮病",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "恩诺沙星",
+            "relation": "used_for",
+            "next_hop_name": "犬传染性气管支气管炎",
+            "evidence_count": 1
+          }
+        ],
+        "enrofloxacin": []
+      }
+    },
+    {
+      "zh": "马罗匹坦",
+      "en": "maropitant",
+      "query": "马罗匹坦有什么作用？",
+      "next_hops": {
+        "马罗匹坦": [
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "used_for",
+            "next_hop_name": "呕吐",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "used_for",
+            "next_hop_name": "晕动病",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "dosage_form_of",
+            "next_hop_name": "注射液",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "厌食",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "used_for",
+            "next_hop_name": "呕吐",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "嗜睡",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "used_for",
+            "next_hop_name": "恶心",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "treated_by",
+            "next_hop_name": "慢性肾病",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "drug_class_of",
+            "next_hop_name": "止吐药",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "注射部位疼痛",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "注射部位肿胀",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "流涎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "dosage_form_of",
+            "next_hop_name": "片剂",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "used_for",
+            "next_hop_name": "犬急性呕吐",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "马罗匹坦",
+            "relation": "adverse_reaction",
+            "next_hop_name": "腹泻",
+            "evidence_count": 1
+          }
+        ],
+        "maropitant": []
+      }
+    },
+    {
+      "zh": "巨食管症",
+      "en": "megaesophagus",
+      "query": "猫巨食道症有哪些症状？",
+      "next_hops": {
+        "巨食管症": [
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "反流",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "causes",
+            "next_hop_name": "弓蛔虫病",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "diagnosed_by",
+            "next_hop_name": "组织病理学检查",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "食管扩张",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "体重减轻",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "diagnosed_by",
+            "next_hop_name": "尸检",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "肺充血",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "diagnosed_by",
+            "next_hop_name": "X线检查",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "中性粒细胞毒性变化",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "is_a",
+            "next_hop_name": "先天性巨食管症",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "发热",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "口臭",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "has_symptom",
+            "next_hop_name": "吞咽困难",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "complication_of",
+            "next_hop_name": "吸入性肺炎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "巨食管症",
+            "relation": "treated_by",
+            "next_hop_name": "吸氧治疗",
+            "evidence_count": 1
+          }
+        ],
+        "megaesophagus": []
+      }
+    },
+    {
+      "zh": "犬细小病毒病",
+      "en": "canine parvovirus",
+      "query": "犬细小病毒病有哪些症状？",
+      "next_hops": {
+        "犬细小病毒病": [
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "diagnosed_by",
+            "next_hop_name": "血清学检测",
+            "evidence_count": 5
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "核心疫苗",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "CPV 疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "MLV 疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "diagnosed_by",
+            "next_hop_name": "抗CPV抗体",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "核心MLV疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "犬四联疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "犬用核心MLV 疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "prevents",
+            "next_hop_name": "犬类核心 MLV 疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "causes",
+            "next_hop_name": "犬细小病毒",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "causes",
+            "next_hop_name": "细小病毒性肠炎",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬细小病毒病",
+            "relation": "used_for",
+            "next_hop_name": "重组活疫苗",
+            "evidence_count": 1
+          }
+        ],
+        "canine parvovirus": []
+      }
+    },
+    {
+      "zh": "犬瘟热",
+      "en": "canine distemper",
+      "query": "犬瘟热有哪些症状？",
+      "next_hops": {
+        "犬瘟热": [
+          {
+            "seed_name": "犬瘟热",
+            "relation": "diagnosed_by",
+            "next_hop_name": "血清学检测",
+            "evidence_count": 4
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "causes",
+            "next_hop_name": "犬瘟热病毒",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "causes",
+            "next_hop_name": "犬瘟热病毒",
+            "evidence_count": 3
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "体温升高",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "prevents",
+            "next_hop_name": "核心疫苗",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "精神不振",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "血样便",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "食欲减退",
+            "evidence_count": 2
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "prevents",
+            "next_hop_name": "MLV 疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "causes",
+            "next_hop_name": "MLV疫苗",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "diagnosed_by",
+            "next_hop_name": "PCR检查",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "diagnosed_by",
+            "next_hop_name": "rt-pcr",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "体温升高",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "has_symptom",
+            "next_hop_name": "咳嗽",
+            "evidence_count": 1
+          },
+          {
+            "seed_name": "犬瘟热",
+            "relation": "risk_factor_for",
+            "next_hop_name": "应激",
+            "evidence_count": 1
+          }
+        ],
+        "canine distemper": []
+      }
+    }
+  ],
+  "retriever": [
+    {
+      "seed": "恩诺沙星",
+      "query": "恩诺沙星适用于哪些感染？",
+      "graph_stage_input": 2,
+      "graph_stage_output": 12,
+      "graph_stage_duration_ms": 16,
+      "warnings": [
+        "NEIGHBOR_BUDGET_EXCEEDED"
+      ],
+      "final_graph_chunks": [],
+      "final_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.1 恩诺沙星片（Enrofloxacin）",
+          "score": 0.9894592913378091
+        },
+        {
+          "rank": 2,
+          "doc_name": "一例猫导尿管留置导致泌尿道耐药菌感染的病例报告.pdf",
+          "heading": "2.3 泌尿道感染的治疗",
+          "score": 0.8469691054602948
+        },
+        {
+          "rank": 3,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.6.2 口服液（犬、猫）",
+          "score": 0.8427762828488423
+        },
+        {
+          "rank": 4,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.7 手册参考抗菌 / 抗原虫药（超说明书，须兽医评估）",
+          "score": 0.826677885834713
+        },
+        {
+          "rank": 5,
+          "doc_name": "册-03_泌尿肾脏内分泌与神经疾病.md",
+          "heading": "3.1 细菌性膀胱炎 / 下尿路感染",
+          "score": 0.8092417909232081
+        },
+        {
+          "rank": 6,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.2 马波沙星咀嚼片（Marbofloxacin）",
+          "score": null
+        },
+        {
+          "rank": 7,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.6.1 胶囊（犬）",
+          "score": null
+        },
+        {
+          "rank": 8,
+          "doc_name": "药-01_抗菌药物.md",
+          "heading": "1.6.3 禁忌与注意",
+          "score": null
+        }
+      ]
+    },
+    {
+      "seed": "马罗匹坦",
+      "query": "马罗匹坦有什么作用？",
+      "graph_stage_input": 2,
+      "graph_stage_output": 6,
+      "graph_stage_duration_ms": 13,
+      "warnings": [
+        "NEIGHBOR_TRUNCATED"
+      ],
+      "final_graph_chunks": [],
+      "final_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "药-05_胃肠与止吐药.md",
+          "heading": "5.1 枸橼酸马罗匹坦（Maropitant Citrate）",
+          "score": 0.96011809171807
+        },
+        {
+          "rank": 2,
+          "doc_name": "药-05_胃肠与止吐药.md",
+          "heading": "5.1.L 标签说明书要点（原文提炼，英文术语与剂量保留）",
+          "score": 0.8736893296470826
+        },
+        {
+          "rank": 3,
+          "doc_name": "药-05_胃肠与止吐药.md",
+          "heading": "5.1.2 片剂（犬）",
+          "score": 0.8693533739539554
+        },
+        {
+          "rank": 4,
+          "doc_name": "药-05_胃肠与止吐药.md",
+          "heading": "5.1.1 注射液",
+          "score": 0.854895881065129
+        },
+        {
+          "rank": 5,
+          "doc_name": "册-01_消化系统疾病.md",
+          "heading": "1.1 呕吐 / 急性胃炎",
+          "score": 0.835728328057177
+        },
+        {
+          "rank": 6,
+          "doc_name": "药-05_胃肠与止吐药.md",
+          "heading": "5.2 米氮平透皮膏（Mirtazapine，商品名 Mirataz，猫）",
+          "score": null
+        },
+        {
+          "rank": 7,
+          "doc_name": "册-01_消化系统疾病.md",
+          "heading": "1.2 慢性腹泻 / 慢性肠病",
+          "score": null
+        }
+      ]
+    },
+    {
+      "seed": "巨食管症",
+      "query": "猫巨食道症有哪些症状？",
+      "graph_stage_input": 2,
+      "graph_stage_output": 8,
+      "graph_stage_duration_ms": 15,
+      "warnings": [
+        "NEIGHBOR_TRUNCATED"
+      ],
+      "final_graph_chunks": [
+        {
+          "rank": 4,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "2 | Case Presentation",
+          "content": "however, molecular confirmation was not performed. A plain thoracic radiograph showed soft-tissue opacity dorsal to the trachea, and the barium esophagogram confirmed generalized megaesophagus (Figure"
+        }
+      ],
+      "final_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "1 | Introduction",
+          "score": 0.9697411391963529
+        },
+        {
+          "rank": 2,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+          "score": 0.9463177660898625
+        },
+        {
+          "rank": 3,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "2 | Case Presentation",
+          "score": 0.8962515425388549
+        },
+        {
+          "rank": 4,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "2 | Case Presentation",
+          "score": 0.7247451300694031
+        },
+        {
+          "rank": 5,
+          "doc_name": "一例猫甲亢继发全身高血压及心肌肥厚.pdf",
+          "heading": "1. 病例简介",
+          "score": 0.7081226117330105
+        },
+        {
+          "rank": 6,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "Generalized Megaesophagus Concurrent With Toxocariasis in a Cat",
+          "score": null
+        },
+        {
+          "rank": 7,
+          "doc_name": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+          "heading": "2 | Case Presentation",
+          "score": null
+        },
+        {
+          "rank": 8,
+          "doc_name": "一例猫甲亢继发全身高血压及心肌肥厚.pdf",
+          "heading": "预后",
+          "score": null
+        },
+        {
+          "rank": 9,
+          "doc_name": "一例猫甲亢继发全身高血压及心肌肥厚.pdf",
+          "heading": "2. 检查",
+          "score": null
+        }
+      ]
+    },
+    {
+      "seed": "犬细小病毒病",
+      "query": "犬细小病毒病有哪些症状？",
+      "graph_stage_input": 4,
+      "graph_stage_output": 35,
+      "graph_stage_duration_ms": 34,
+      "warnings": [
+        "NEIGHBOR_BUDGET_EXCEEDED"
+      ],
+      "final_graph_chunks": [
+        {
+          "rank": 5,
+          "doc_name": "猫狗疫苗接种指南.pdf",
+          "heading": "母源抗体对免疫接种的影响",
+          "content": "学检测试剂盒已被证明在灵敏度、特异性、阳性和阴性预测值（PPV 和 NPV）以及总体准确性 (OA)方面存在差异（Bergmann 等，2020） ；Bergmann, Halzheu 等，2021a；Bergmann, Zablotski等，2021b；Dall'Ara 等，2021；DiGangi, Gray 等，2011a；Egerer 等，2022；Meazzi 等.，2022；Mende"
+        }
+      ],
+      "final_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "一例犬利什曼病的诊断和治疗.pdf",
+          "heading": "7.3  临床症状",
+          "score": 0.3452504788191216
+        },
+        {
+          "rank": 2,
+          "doc_name": "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+          "heading": "3.6  传染病筛查",
+          "score": 0.3183764515348475
+        },
+        {
+          "rank": 3,
+          "doc_name": "猫狗疫苗接种指南.pdf",
+          "heading": "母源抗体对免疫接种的影响",
+          "score": 0.31382800630317054
+        },
+        {
+          "rank": 4,
+          "doc_name": "猫狗疫苗接种指南.pdf",
+          "heading": "疫苗接种后不良事件的问题",
+          "score": 0.30358723446258296
+        },
+        {
+          "rank": 5,
+          "doc_name": "猫狗疫苗接种指南.pdf",
+          "heading": "母源抗体对免疫接种的影响",
+          "score": 0.25357882437887236
+        },
+        {
+          "rank": 6,
+          "doc_name": "一例犬利什曼病的诊断和治疗.pdf",
+          "heading": "7.2 传播媒介",
+          "score": null
+        },
+        {
+          "rank": 7,
+          "doc_name": "一例犬利什曼病的诊断和治疗.pdf",
+          "heading": "7.4  临床诊断",
+          "score": null
+        },
+        {
+          "rank": 8,
+          "doc_name": "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+          "heading": "3.5  SNAP cPL",
+          "score": null
+        },
+        {
+          "rank": 9,
+          "doc_name": "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+          "heading": "4.影像学检查",
+          "score": null
+        }
+      ]
+    },
+    {
+      "seed": "犬瘟热",
+      "query": "犬瘟热有哪些症状？",
+      "graph_stage_input": 3,
+      "graph_stage_output": 23,
+      "graph_stage_duration_ms": 31,
+      "warnings": [
+        "NEIGHBOR_BUDGET_EXCEEDED"
+      ],
+      "final_graph_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+          "heading": "6. 讨论",
+          "content": "本病例中该犬就诊时呼吸系统症状表现并不明显，因此并未对其进行胸部X线检查或气管灌洗。但巴西最新报道了一例3月龄混血雌犬，混合感染犬瘟病毒和星形诺卡氏菌（N.asiatica），患犬出现明显的咳嗽、体温升高等典型的犬瘟症状，且出现了胸腔积液，该犬死后剖检发现患犬肺部质地坚硬，有脓性结节，革兰染色发现革兰氏阳性分支状杆菌，但微生物培养未见细菌生长，最终[3]。通过RT-PCR确诊星形诺卡氏菌（N.as"
+        }
+      ],
+      "final_chunks": [
+        {
+          "rank": 1,
+          "doc_name": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+          "heading": "6. 讨论",
+          "score": 0.7853928537205845
+        },
+        {
+          "rank": 2,
+          "doc_name": "中国兽药典.pdf",
+          "heading": "2毒种",
+          "score": 0.7829074675604271
+        },
+        {
+          "rank": 3,
+          "doc_name": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+          "heading": "2.1体格检查",
+          "score": 0.7725936588178081
+        },
+        {
+          "rank": 4,
+          "doc_name": "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+          "heading": "2.体格检查",
+          "score": 0.7363716458335261
+        },
+        {
+          "rank": 5,
+          "doc_name": "中国兽药典.pdf",
+          "heading": "4成品检验",
+          "score": 0.7186866667536007
+        },
+        {
+          "rank": 6,
+          "doc_name": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+          "heading": "6. 讨论",
+          "score": null
+        },
+        {
+          "rank": 7,
+          "doc_name": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+          "heading": "6. 讨论",
+          "score": null
+        },
+        {
+          "rank": 8,
+          "doc_name": "中国兽药典.pdf",
+          "heading": "3生产用原辅料",
+          "score": null
+        }
+      ]
+    }
+  ]
+}

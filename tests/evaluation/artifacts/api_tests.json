@@ -1,0 +1,306 @@
+{
+  "generated_at": "2026-11-27T19:46:57+0800",
+  "summary": {
+    "total": 19,
+    "passed": 16,
+    "failed": 3,
+    "pass_rate": 0.8421
+  },
+  "results": [
+    {
+      "id": "F01",
+      "name": "健康检查 / ready",
+      "passed": true,
+      "detail": {
+        "health": {
+          "status": "ok",
+          "name": "VerityAgent",
+          "version": "0.1.0"
+        },
+        "ready": {
+          "ready": true,
+          "postgres": true,
+          "redis": true,
+          "minio": true,
+          "weaviate": true,
+          "neo4j": true,
+          "providers": 3
+        }
+      },
+      "duration_ms": 41.74140002578497
+    },
+    {
+      "id": "F02",
+      "name": "管理员登录 / me",
+      "passed": true,
+      "detail": {
+        "status": 200,
+        "body": {
+          "user": {
+            "id": "e21516af-ff6f-40af-b8cb-c630ce9e7d0e",
+            "username": "xiaoxin",
+            "role": "admin",
+            "email": null
+          },
+          "permissions": [
+            "admin:kb",
+            "admin:users",
+            "doc:read:*",
+            "doc:write:*",
+            "kb:read",
+            "kb:read:*",
+            "kb:write:*",
+            "tool:kb:conflict",
+            "tool:kb:search",
+            "tool:memory:recall"
+          ]
+        }
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F03",
+      "name": "错误密码 401 / 无 token 401",
+      "passed": false,
+      "detail": {
+        "bad_password": 401,
+        "no_token": 200
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F04",
+      "name": "只读用户：管理面 403、登录态可用",
+      "passed": true,
+      "detail": {
+        "kb_list": 403,
+        "me": 200
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F05",
+      "name": "创建会话 / 会话列表",
+      "passed": true,
+      "detail": {
+        "created": {
+          "id": "6bbf96c3-9d68-44a8-9b31-c48d54a83c8a",
+          "title": "API-EVAL-基础",
+          "status": "active",
+          "created_at": "2026-11-27T19:44:46.606060+08:00"
+        },
+        "list_status": 200
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F06",
+      "name": "非流式消息 200/completed",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "status": "completed",
+        "usage": {
+          "input_tokens": 3686,
+          "output_tokens": 285,
+          "total_tokens": 3971,
+          "cached_input_tokens": 3328,
+          "reasoning_tokens": 38,
+          "source": "provider"
+        }
+      },
+      "duration_ms": 2356.8361999932677
+    },
+    {
+      "id": "F07",
+      "name": "SSE 事件序列完整 / id 单调唯一 / 工具事件",
+      "passed": true,
+      "detail": {
+        "required_present": [
+          "assistant.completed",
+          "assistant.started",
+          "done",
+          "run.completed",
+          "run.started",
+          "turn.started"
+        ],
+        "missing": [],
+        "event_count": 4636,
+        "id_unique": false,
+        "id_monotonic": true,
+        "tool_events": true,
+        "answer_chars": 2359,
+        "final": "run.completed"
+      },
+      "duration_ms": 36990.79900002107
+    },
+    {
+      "id": "F08",
+      "name": "消息列表：不返回 system、seq 升序、round_id 分组",
+      "passed": true,
+      "detail": {
+        "roles": [
+          "user",
+          "assistant",
+          "tool",
+          "tool",
+          "assistant",
+          "tool",
+          "tool",
+          "assistant",
+          "tool",
+          "tool",
+          "assistant",
+          "tool",
+          "assistant"
+        ],
+        "round_ids": [
+          "01a21cd2-8831-7aa3-a3a6-b8dae653ddb5"
+        ]
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F09",
+      "name": "幂等：运行中/完成后重复请求不重跑",
+      "passed": true,
+      "detail": {
+        "first": {
+          "http": 202,
+          "run": "aa761b3e-0887-5250-87f5-1165c6c5d366"
+        },
+        "second": {
+          "http": 202,
+          "run": "aa761b3e-0887-5250-87f5-1165c6c5d366",
+          "status": "queued"
+        },
+        "third": {
+          "http": 200,
+          "status": "completed",
+          "same_run": true
+        }
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F10",
+      "name": "幂等冲突：同 client_message_id 不同内容 409",
+      "passed": false,
+      "detail": {
+        "http": 200,
+        "body": "{\"message_id\":\"1498b78b-93e2-4f10-b5ce-24f48d3047a3\",\"client_message_id\":\"6bf5c749-1281-4f8c-b0ff-c5aa5b6562db\",\"run_id\":\"aa761b3e-0887-5250-87f5-1165c6c5d366\",\"turn_id\":\"01a21cd3-18d8-7bf4-80c8-650200c1bd16\",\"status\":\"completed\",\"events_url\":\"/runs/aa761b3e-0887-5250-87f5-1165c6c5d366/events\",\"stre"
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F11",
+      "name": "取消运行：202 且终态 cancelled，不阻塞后续",
+      "passed": true,
+      "detail": {
+        "cancel_http": 202,
+        "run_status": "cancelled",
+        "assistant_status": null
+      },
+      "duration_ms": 2123.01589990966
+    },
+    {
+      "id": "F12",
+      "name": "SSE 断线重连：Last-Event-ID 续传且无回退",
+      "passed": true,
+      "detail": {
+        "first_n": 5,
+        "second_n": 4598,
+        "last_id": "75cd847b-7e0e-5faa-b825-767e95328bd0:5",
+        "seq_monotonic": true,
+        "second_final": "done",
+        "dup_ids": 0
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F13",
+      "name": "参数校验：422 / 404",
+      "passed": true,
+      "detail": {
+        "empty_content": 422,
+        "bad_uuid": 422,
+        "missing_conversation": 404,
+        "unknown_run": 404
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F14",
+      "name": "只读用户可对话并检索知识库",
+      "passed": true,
+      "detail": {
+        "http": 200,
+        "status": "completed"
+      },
+      "duration_ms": 6504.591200035065
+    },
+    {
+      "id": "F15",
+      "name": "知识库管理面：文档全部 completed",
+      "passed": true,
+      "detail": {
+        "kb_count": 2,
+        "doc_count": 70,
+        "all_completed": true
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F16",
+      "name": "不同会话并发请求均完成",
+      "passed": false,
+      "detail": {
+        "a": {
+          "http": 200,
+          "status": "completed"
+        },
+        "b": {
+          "http": 409,
+          "status": null
+        }
+      },
+      "duration_ms": 7631.5987999551
+    },
+    {
+      "id": "F17",
+      "name": "同一会话并发：只允许一个执行者（409/202 均接受）",
+      "passed": true,
+      "detail": {
+        "codes": {
+          "a": 200,
+          "b": 409
+        },
+        "bodies": {
+          "a": "{'message_id': 'c0b72d1f-765b-401b-8d83-f48a0739855e', 'client_message_id': 'c0f5c5f6-f14e-42a8-b441-f675956b01ab', 'run_id': 'fc65d77a-d9f6-5c1c-9ed6-2e8b7950c9b9', 'turn_id': '01a21cd4-497b-70a2-b3f",
+          "b": "{'error': {'code': 'LEASE_CONFLICT', 'message': '会话已有活跃 run', 'user_visible': True, 'retryable': False, 'details': {'conversation_id': 'b85480cc-5688-4600-8414-ce9d50842bcc'}, 'request_id': 'req_01a21"
+        }
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F18",
+      "name": "消息分页：limit=2 返回 next_cursor",
+      "passed": true,
+      "detail": {
+        "items": 2,
+        "next_cursor": "eyJzZXEiOjJ9"
+      },
+      "duration_ms": null
+    },
+    {
+      "id": "F19",
+      "name": "超长消息被拒绝（422）",
+      "passed": true,
+      "detail": {
+        "http": 422,
+        "body": "{\"error\":{\"code\":\"INVALID_REQUEST\",\"message\":\"请求参数校验失败\",\"user_visible\":true,\"retryable\":false,\"details\":{\"errors\":[{\"type\":\"value_error\",\"loc\":[\"body\"],\"msg\":\"Value error, content 超过 200000 字符\",\"input"
+      },
+      "duration_ms": null
+    }
+  ]
+}

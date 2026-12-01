@@ -1,0 +1,796 @@
+{
+  "totals": {
+    "documents": 72,
+    "ok": 72,
+    "failed": 0,
+    "skipped": 0,
+    "blocks": 22664,
+    "chunks": 2909,
+    "tokens": 845964
+  },
+  "chunk_count": 2909,
+  "token_stats": {
+    "min": 50,
+    "p50": 301,
+    "p90": 517,
+    "p99": 593,
+    "max": 600,
+    "mean": 290.8
+  },
+  "section_types": {
+    "paragraph": 2293,
+    "table": 480,
+    "list": 136
+  },
+  "table_chunks": 480,
+  "table_rows": 503,
+  "empty_heading_path": 2,
+  "suspicious_heading": 9,
+  "replacement_chars": 3,
+  "duplicate_chunks": 25,
+  "heading_depth": {
+    "1": 226,
+    "2": 1358,
+    "3": 921,
+    "4": 216,
+    "5": 90,
+    "6": 96,
+    "0": 2
+  },
+  "per_doc": [
+    {
+      "source": "中国兽药典.pdf",
+      "chunks": 670,
+      "tokens": 145475,
+      "min": 50,
+      "p50": 167,
+      "p90": 447,
+      "max": 599,
+      "tables": 0
+    },
+    {
+      "source": "WSAVA 犬猫生殖管理指南.pdf",
+      "chunks": 472,
+      "tokens": 178998,
+      "min": 59,
+      "p50": 385,
+      "p90": 545,
+      "max": 600,
+      "tables": 30
+    },
+    {
+      "source": "猫狗疫苗接种指南.pdf",
+      "chunks": 176,
+      "tokens": 66449,
+      "min": 79,
+      "p50": 387,
+      "p90": 562,
+      "max": 600,
+      "tables": 27
+    },
+    {
+      "source": "药-03_抗寄生虫药.md",
+      "chunks": 92,
+      "tokens": 38909,
+      "min": 81,
+      "p50": 475,
+      "p90": 579,
+      "max": 600,
+      "tables": 79
+    },
+    {
+      "source": "lobprise-et-al-2025-2025-felinevma-feline-oral-health-and-dental-care-guidelines.pdf",
+      "chunks": 83,
+      "tokens": 30586,
+      "min": 93,
+      "p50": 385,
+      "p90": 524,
+      "max": 590,
+      "tables": 1
+    },
+    {
+      "source": "册-05_中毒与急救.md",
+      "chunks": 65,
+      "tokens": 18145,
+      "min": 51,
+      "p50": 191,
+      "p90": 565,
+      "max": 600,
+      "tables": 34
+    },
+    {
+      "source": "药-01_抗菌药物.md",
+      "chunks": 57,
+      "tokens": 17792,
+      "min": 65,
+      "p50": 266,
+      "p90": 559,
+      "max": 600,
+      "tables": 35
+    },
+    {
+      "source": "册-01_消化系统疾病.md",
+      "chunks": 47,
+      "tokens": 8733,
+      "min": 51,
+      "p50": 146,
+      "p90": 352,
+      "max": 450,
+      "tables": 14
+    },
+    {
+      "source": "药-07_皮肤免疫与外用药物.md",
+      "chunks": 45,
+      "tokens": 11544,
+      "min": 55,
+      "p50": 211,
+      "p90": 529,
+      "max": 582,
+      "tables": 27
+    },
+    {
+      "source": "册-03_泌尿肾脏内分泌与神经疾病.md",
+      "chunks": 43,
+      "tokens": 9115,
+      "min": 53,
+      "p50": 157,
+      "p90": 393,
+      "max": 589,
+      "tables": 11
+    },
+    {
+      "source": "猫支气管败血波氏菌感染诊断技术规范.pdf",
+      "chunks": 38,
+      "tokens": 7413,
+      "min": 52,
+      "p50": 136,
+      "p90": 442,
+      "max": 600,
+      "tables": 8
+    },
+    {
+      "source": "药-06_心血管与利尿药.md",
+      "chunks": 36,
+      "tokens": 12218,
+      "min": 56,
+      "p50": 332,
+      "p90": 583,
+      "max": 599,
+      "tables": 18
+    },
+    {
+      "source": "药-04_麻醉镇静与神经泌尿用药.md",
+      "chunks": 35,
+      "tokens": 12415,
+      "min": 70,
+      "p50": 322,
+      "p90": 573,
+      "max": 583,
+      "tables": 18
+    },
+    {
+      "source": "药-09_血液止血与抗血栓药.md",
+      "chunks": 35,
+      "tokens": 11269,
+      "min": 55,
+      "p50": 303,
+      "p90": 567,
+      "max": 599,
+      "tables": 29
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Martin - Germline Pathogenic Variant in the APC Gene Suggestive of Gardner.pdf",
+      "chunks": 34,
+      "tokens": 13268,
+      "min": 95,
+      "p50": 399,
+      "p90": 432,
+      "max": 593,
+      "tables": 0
+    },
+    {
+      "source": "肥厚性心肌病继发动脉血栓.pdf",
+      "chunks": 32,
+      "tokens": 10244,
+      "min": 50,
+      "p50": 376,
+      "p90": 528,
+      "max": 581,
+      "tables": 3
+    },
+    {
+      "source": "药-02_抗炎镇痛与NSAID.md",
+      "chunks": 32,
+      "tokens": 9732,
+      "min": 67,
+      "p50": 252,
+      "p90": 566,
+      "max": 597,
+      "tables": 20
+    },
+    {
+      "source": "药-05_胃肠与止吐药.md",
+      "chunks": 32,
+      "tokens": 7559,
+      "min": 50,
+      "p50": 234,
+      "p90": 444,
+      "max": 592,
+      "tables": 14
+    },
+    {
+      "source": "一例整合医学治疗犬特发癫痫并发四肢瘫痪病例.pdf",
+      "chunks": 31,
+      "tokens": 8766,
+      "min": 63,
+      "p50": 249,
+      "p90": 442,
+      "max": 584,
+      "tables": 6
+    },
+    {
+      "source": "猫疱疹病毒感染诊断技术规范.pdf",
+      "chunks": 31,
+      "tokens": 4715,
+      "min": 51,
+      "p50": 123,
+      "p90": 312,
+      "max": 325,
+      "tables": 6
+    },
+    {
+      "source": "猫杯状病毒感染诊断技术规范.pdf",
+      "chunks": 30,
+      "tokens": 4598,
+      "min": 56,
+      "p50": 107,
+      "p90": 308,
+      "max": 353,
+      "tables": 6
+    },
+    {
+      "source": "一例犬子宫蓄脓病例的住院监护和治疗.pdf",
+      "chunks": 28,
+      "tokens": 4738,
+      "min": 52,
+      "p50": 144,
+      "p90": 226,
+      "max": 460,
+      "tables": 4
+    },
+    {
+      "source": "药-08_内分泌用药.md",
+      "chunks": 27,
+      "tokens": 5493,
+      "min": 55,
+      "p50": 204,
+      "p90": 340,
+      "max": 535,
+      "tables": 20
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Patil - Cardiac Chemodectoma With Recurrent Pericardial Effusion and Cardiac.pdf",
+      "chunks": 26,
+      "tokens": 8195,
+      "min": 51,
+      "p50": 375,
+      "p90": 477,
+      "max": 553,
+      "tables": 1
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Soares - Cyclosporine as a Novel Therapeutic Option for Eosinophilic Cystitis.pdf",
+      "chunks": 24,
+      "tokens": 8672,
+      "min": 55,
+      "p50": 393,
+      "p90": 490,
+      "max": 568,
+      "tables": 0
+    },
+    {
+      "source": "册-04_心血管与血液疾病.md",
+      "chunks": 24,
+      "tokens": 4396,
+      "min": 53,
+      "p50": 125,
+      "p90": 348,
+      "max": 572,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Hajipour - Hepatic B‐Cell Lymphoma in a Common Mynah  Acridotheres tristis   A.pdf",
+      "chunks": 23,
+      "tokens": 8911,
+      "min": 65,
+      "p50": 394,
+      "p90": 490,
+      "max": 576,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Honeckman - Evaluation of a Young Dog for Escalating Aggression Toward Both.pdf",
+      "chunks": 22,
+      "tokens": 8774,
+      "min": 211,
+      "p50": 389,
+      "p90": 504,
+      "max": 572,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Suga - Corneal Lesions Associated With Feline Herpesvirus‐1 Modified Live.pdf",
+      "chunks": 22,
+      "tokens": 8138,
+      "min": 64,
+      "p50": 394,
+      "p90": 451,
+      "max": 525,
+      "tables": 0
+    },
+    {
+      "source": "一例犬原发性免疫介导性溶血性贫血的诊治 .pdf",
+      "chunks": 21,
+      "tokens": 5845,
+      "min": 79,
+      "p50": 272,
+      "p90": 504,
+      "max": 569,
+      "tables": 4
+    },
+    {
+      "source": "一例犬坏死性胆囊炎诊断和治疗.pdf",
+      "chunks": 20,
+      "tokens": 4455,
+      "min": 56,
+      "p50": 155,
+      "p90": 465,
+      "max": 576,
+      "tables": 8
+    },
+    {
+      "source": "犬和猫细小病毒 PCR 检测方法.pdf",
+      "chunks": 20,
+      "tokens": 3470,
+      "min": 67,
+      "p50": 151,
+      "p90": 272,
+      "max": 437,
+      "tables": 3
+    },
+    {
+      "source": "猫免疫缺陷病毒核酸检测方法.pdf",
+      "chunks": 20,
+      "tokens": 4043,
+      "min": 85,
+      "p50": 158,
+      "p90": 331,
+      "max": 594,
+      "tables": 6
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Azargoun - Generalized Megaesophagus Concurrent With Toxocariasis in a Cat.pdf",
+      "chunks": 19,
+      "tokens": 6828,
+      "min": 78,
+      "p50": 390,
+      "p90": 401,
+      "max": 428,
+      "tables": 0
+    },
+    {
+      "source": "一例犬利什曼病的诊断和治疗.pdf",
+      "chunks": 19,
+      "tokens": 4546,
+      "min": 73,
+      "p50": 222,
+      "p90": 391,
+      "max": 502,
+      "tables": 2
+    },
+    {
+      "source": "犬急性胰腺炎并发急性肝功能衰竭的病例报告.pdf",
+      "chunks": 19,
+      "tokens": 4652,
+      "min": 73,
+      "p50": 214,
+      "p90": 381,
+      "max": 564,
+      "tables": 4
+    },
+    {
+      "source": "猫白血病病毒核酸检测方法.pdf",
+      "chunks": 19,
+      "tokens": 4117,
+      "min": 83,
+      "p50": 156,
+      "p90": 428,
+      "max": 583,
+      "tables": 6
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Foroughi-Gilvaee - Synchronous Multiple Primary Tumors in a Dog  A Case Report.pdf",
+      "chunks": 18,
+      "tokens": 6326,
+      "min": 112,
+      "p50": 368,
+      "p90": 492,
+      "max": 594,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Sandrini - Fatal Suppurative Bronchopneumonia Associated With.pdf",
+      "chunks": 18,
+      "tokens": 5932,
+      "min": 130,
+      "p50": 363,
+      "p90": 405,
+      "max": 448,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Silva - Severe Fibrosing Pleuritis Secondary to Chronic Chylothorax in a.pdf",
+      "chunks": 18,
+      "tokens": 6804,
+      "min": 73,
+      "p50": 396,
+      "p90": 479,
+      "max": 594,
+      "tables": 0
+    },
+    {
+      "source": "一例猫拜宠爽（氯菊酯吡虫啉）中毒的病例报告.pdf",
+      "chunks": 18,
+      "tokens": 3343,
+      "min": 52,
+      "p50": 118,
+      "p90": 371,
+      "max": 443,
+      "tables": 4
+    },
+    {
+      "source": "一例犬免疫性血小板减少症的病理分析报告.pdf",
+      "chunks": 17,
+      "tokens": 2967,
+      "min": 51,
+      "p50": 142,
+      "p90": 284,
+      "max": 438,
+      "tables": 2
+    },
+    {
+      "source": "册-02_皮肤与耳疾病.md",
+      "chunks": 17,
+      "tokens": 2852,
+      "min": 53,
+      "p50": 127,
+      "p90": 283,
+      "max": 408,
+      "tables": 2
+    },
+    {
+      "source": "一例犬免疫介导性溶血性贫血 (IMHA) 病例报告.pdf",
+      "chunks": 16,
+      "tokens": 4363,
+      "min": 70,
+      "p50": 245,
+      "p90": 520,
+      "max": 552,
+      "tables": 3
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Nozari - Bilateral Ovarian Cystadenoma in a Dog  Morphological and.pdf",
+      "chunks": 15,
+      "tokens": 4717,
+      "min": 71,
+      "p50": 373,
+      "p90": 531,
+      "max": 599,
+      "tables": 0
+    },
+    {
+      "source": "一例猫甲亢继发全身高血压及心肌肥厚.pdf",
+      "chunks": 15,
+      "tokens": 3800,
+      "min": 70,
+      "p50": 236,
+      "p90": 471,
+      "max": 555,
+      "tables": 3
+    },
+    {
+      "source": "册-06_疫苗与免疫程序.md",
+      "chunks": 15,
+      "tokens": 3527,
+      "min": 72,
+      "p50": 201,
+      "p90": 361,
+      "max": 575,
+      "tables": 7
+    },
+    {
+      "source": "幼猫感染性心包炎的病例分析.pdf",
+      "chunks": 15,
+      "tokens": 3232,
+      "min": 56,
+      "p50": 130,
+      "p90": 381,
+      "max": 423,
+      "tables": 0
+    },
+    {
+      "source": "犬新星诺卡氏菌合并犬瘟病毒感染的病例报告.pdf",
+      "chunks": 15,
+      "tokens": 4467,
+      "min": 61,
+      "p50": 375,
+      "p90": 513,
+      "max": 557,
+      "tables": 1
+    },
+    {
+      "source": "犬盘状红斑狼疮的诊断和治疗.pdf",
+      "chunks": 15,
+      "tokens": 3651,
+      "min": 50,
+      "p50": 236,
+      "p90": 394,
+      "max": 589,
+      "tables": 1
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Anderson - Cutaneous Mast Cell Tumor With Metastasis in a Pet Cairo Spiny.pdf",
+      "chunks": 14,
+      "tokens": 4685,
+      "min": 91,
+      "p50": 373,
+      "p90": 481,
+      "max": 512,
+      "tables": 0
+    },
+    {
+      "source": "犬双眼前葡萄膜炎疑继发于子宫蓄脓病例报告.pdf",
+      "chunks": 14,
+      "tokens": 3827,
+      "min": 101,
+      "p50": 207,
+      "p90": 480,
+      "max": 487,
+      "tables": 4
+    },
+    {
+      "source": "猫细菌性胆囊炎的病例分析.pdf",
+      "chunks": 14,
+      "tokens": 2657,
+      "min": 57,
+      "p50": 148,
+      "p90": 371,
+      "max": 501,
+      "tables": 2
+    },
+    {
+      "source": "一例犬肾上腺皮质机能减退症的诊治.pdf",
+      "chunks": 13,
+      "tokens": 3006,
+      "min": 53,
+      "p50": 226,
+      "p90": 474,
+      "max": 496,
+      "tables": 1
+    },
+    {
+      "source": "一例老年犬食道异物开胸术麻醉病例报告.pdf",
+      "chunks": 13,
+      "tokens": 4288,
+      "min": 113,
+      "p50": 374,
+      "p90": 493,
+      "max": 525,
+      "tables": 0
+    },
+    {
+      "source": "Case Reports in Veterinary Medicine - 2026 - Valeri - Prenatal Ultrasonographic Detection of Intracardiac Thrombi in Canine.pdf",
+      "chunks": 12,
+      "tokens": 4662,
+      "min": 301,
+      "p50": 373,
+      "p90": 468,
+      "max": 567,
+      "tables": 0
+    },
+    {
+      "source": "一例犬异位型输尿管囊肿的病例报告.pdf",
+      "chunks": 12,
+      "tokens": 3869,
+      "min": 90,
+      "p50": 372,
+      "p90": 519,
+      "max": 531,
+      "tables": 0
+    },
+    {
+      "source": "锁定骨板在枢椎骨折中的应用.pdf",
+      "chunks": 12,
+      "tokens": 3353,
+      "min": 82,
+      "p50": 227,
+      "p90": 498,
+      "max": 577,
+      "tables": 0
+    },
+    {
+      "source": "一例犬先天性三尖瓣狭窄病例报告.pdf",
+      "chunks": 11,
+      "tokens": 3282,
+      "min": 118,
+      "p50": 347,
+      "p90": 376,
+      "max": 377,
+      "tables": 0
+    },
+    {
+      "source": "一例犬钩端螺旋体感染的病例分析.pdf",
+      "chunks": 11,
+      "tokens": 3228,
+      "min": 92,
+      "p50": 272,
+      "p90": 474,
+      "max": 552,
+      "tables": 3
+    },
+    {
+      "source": "一例疑似犬原发性心房纤颤的病例分析.pdf",
+      "chunks": 11,
+      "tokens": 3093,
+      "min": 71,
+      "p50": 273,
+      "p90": 428,
+      "max": 552,
+      "tables": 1
+    },
+    {
+      "source": "直线切割吻合器切除犬肺肿瘤病例报告.pdf",
+      "chunks": 11,
+      "tokens": 1848,
+      "min": 81,
+      "p50": 116,
+      "p90": 336,
+      "max": 408,
+      "tables": 0
+    },
+    {
+      "source": "犬唇部肿物病例分析.pdf",
+      "chunks": 10,
+      "tokens": 2542,
+      "min": 68,
+      "p50": 173,
+      "p90": 507,
+      "max": 509,
+      "tables": 0
+    },
+    {
+      "source": "犬第三眼睑恶性梭形细胞肿瘤.pdf",
+      "chunks": 10,
+      "tokens": 3100,
+      "min": 74,
+      "p50": 273,
+      "p90": 505,
+      "max": 590,
+      "tables": 0
+    },
+    {
+      "source": "一例猫导尿管留置导致泌尿道耐药菌感染的病例报告.pdf",
+      "chunks": 9,
+      "tokens": 2350,
+      "min": 83,
+      "p50": 315,
+      "p90": 358,
+      "max": 470,
+      "tables": 1
+    },
+    {
+      "source": "一例中药治疗犬后肢轻瘫的病例报告.pdf",
+      "chunks": 8,
+      "tokens": 2482,
+      "min": 77,
+      "p50": 370,
+      "p90": 479,
+      "max": 581,
+      "tables": 1
+    },
+    {
+      "source": "一例犬消化道退行性肉瘤.pdf",
+      "chunks": 8,
+      "tokens": 3407,
+      "min": 250,
+      "p50": 384,
+      "p90": 541,
+      "max": 572,
+      "tables": 0
+    },
+    {
+      "source": "寰枢椎骨折的诊断与治疗.pdf",
+      "chunks": 8,
+      "tokens": 1649,
+      "min": 79,
+      "p50": 132,
+      "p90": 301,
+      "max": 587,
+      "tables": 0
+    },
+    {
+      "source": "一例犬股骨退行性软骨下囊肿的病例报告.pdf",
+      "chunks": 7,
+      "tokens": 2555,
+      "min": 250,
+      "p50": 369,
+      "p90": 412,
+      "max": 535,
+      "tables": 0
+    },
+    {
+      "source": "一例犬骨髓炎引发骨内积气的病例报告.pdf",
+      "chunks": 7,
+      "tokens": 2725,
+      "min": 281,
+      "p50": 379,
+      "p90": 481,
+      "max": 578,
+      "tables": 0
+    },
+    {
+      "source": "肺 叶 扭 转.pdf",
+      "chunks": 7,
+      "tokens": 2568,
+      "min": 199,
+      "p50": 373,
+      "p90": 475,
+      "max": 496,
+      "tables": 0
+    },
+    {
+      "source": "犬葡萄膜皮肤综合症的诊断与治疗.pdf",
+      "chunks": 6,
+      "tokens": 1591,
+      "min": 102,
+      "p50": 197,
+      "p90": 422,
+      "max": 472,
+      "tables": 0
+    }
+  ],
+  "kb": {
+    "kb_count": 2,
+    "doc_count": 70,
+    "chunk_total": 2895,
+    "token_total": 841086,
+    "all_completed": true,
+    "local_doc_count": 72,
+    "missing_in_kb": [
+      "一例犬骨髓炎引发骨内积气的病例报告.pdf",
+      "犬第三眼睑恶性梭形细胞肿瘤.pdf",
+      "猫细菌性胆囊炎的病例分析.pdf"
+    ],
+    "extra_in_kb": [
+      "角膜疾病相关手术及操作常用器械与材料.pdf"
+    ],
+    "chunk_token_mismatches": [],
+    "description_stats": {
+      "min": 7,
+      "p50": 135,
+      "max": 499,
+      "short_lt40": [
+        {
+          "name": "中国兽药典.pdf",
+          "chars": 22,
+          "description": "2025 年版《中国兽药典》报批稿材料：略。"
+        },
+        {
+          "name": "肺 叶 扭 转.pdf",
+          "chars": 7,
+          "description": "肺 叶 扭 转"
+        }
+      ]
+    }
+  }
+}

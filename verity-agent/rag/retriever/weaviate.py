@@ -409,6 +409,58 @@ class WeaviateHybridRecaller:
             query_embedding_cache_hit=embedding_cache_hit,
         )
 
+    async def fetch_chunks_by_ids(
+        self,
+        chunk_ids: list[str],
+        *,
+        kb_ids: list[Any] | None = None,
+        batch_size: int = 200,
+    ) -> list[RetrievedChunk]:
+        """按 chunk_id 批量取回完整 chunk（图证据补水用）。
+
+        图库只保存 ChunkRef.chunk_id/doc_id，不保存正文；这里用 Weaviate
+        ``by_id`` 批量取正文和元数据，不做 BM25/vector 召回、不产生新的
+        候选。``kb_ids`` 非空时同时下推 KB 过滤，避免把越权 KB 的 chunk
+        补进图候选。
+        """
+        from weaviate.classes.query import Filter
+
+        ordered: list[UUID] = []
+        seen: set[UUID] = set()
+        for raw in chunk_ids:
+            try:
+                value = UUID(str(raw))
+            except (TypeError, ValueError):
+                continue
+            if value not in seen:
+                seen.add(value)
+                ordered.append(value)
+        if not ordered:
+            return []
+        limit = max(1, int(batch_size))
+        kb_values = [str(item) for item in (kb_ids or []) if item]
+        chunks_by_id: dict[str, RetrievedChunk] = {}
+        for start in range(0, len(ordered), limit):
+            batch = ordered[start : start + limit]
+            where = Filter.by_id().contains_any(batch)
+            if kb_values:
+                where = where & Filter.by_property("kb_id").contains_any(kb_values)
+            response = await self.store.maybe_to_thread(
+                self.store.doc_chunks.query.fetch_objects,
+                filters=where,
+                limit=len(batch),
+                return_properties=DOC_CHUNK_PROPERTIES,
+            )
+            for obj in getattr(response, "objects", []) or []:
+                chunk = _chunk_from_object(obj)
+                chunks_by_id[chunk.chunk_id] = chunk
+        # 按调用方传入顺序返回，便于图证据按 evidence/next-hop 排序。
+        return [
+            chunks_by_id[str(item)]
+            for item in ordered
+            if str(item) in chunks_by_id
+        ]
+
     async def _bm25(
         self,
         query: str,
